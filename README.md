@@ -41,5 +41,17 @@ pkg install blockball
 | **Python for Quin Studio** (`lang-python`) | 1.0.0 | Studio extension | Python colours and an Outline for Quin Studio (no interpreter on Quin OS yet). |
 | **Web Languages for Quin Studio** (`lang-web`) | 1.0.0 | Studio extension | JavaScript, JSON and CSS colours for Quin Studio. |
 | **Shell and Config Files for Quin Studio** (`lang-config`) | 1.0.0 | Studio extension | Shell scripts (Ctrl+R runs them), Makefiles, YAML, TOML and SQL in Quin Studio. |
+| **Disk Usage** (`diskusage`) | 1.0.0 | app | See what fills your disk, folder by folder, and clear out what you don't need. |
+| **Flashcards** (`flashcards`) | 1.0.0 | app | Learn anything with cards that come back just before you forget them. |
+| **Habits** (`habits`) | 1.0.0 | app | Tick off daily habits and keep your streaks going. |
+| **Hex & Disk Inspector** (`inspector`) | 1.0.0 | app | Look at the bytes of any file, with the structure of disk images, programs and archives decoded beside them. |
+| **Lua Game Kit** (`lua-games`) | 1.0.0 | Studio extension | Make small games in Lua with LOVE: a platformer, a shooter and a breakout to start from, in Quin Studio. |
+| **Network Monitor** (`netmon`) | 1.0.0 | app | Download and upload speed now, the last minute as a graph, and which apps use the network. |
+| **Piano** (`piano`) | 1.0.0 | app | A keyboard to play with the mouse or your computer keys, with five instruments and a recorder. |
+| **Puzzles** (`puzzles`) | 1.0.0 | app | Sudoku, Minesweeper, Solitaire and Nonograms in one window, with best times. |
+| **Realtek RTL8139 Ethernet Driver** (`rtl8139`) | 1.0.0 | driver | Wired networking for the Realtek RTL8139, the 10/100 Ethernet card of many older PCs. |
+| **Sheets** (`sheets`) | 1.0.0 | app | A spreadsheet with formulas, number formats and CSV files. |
+| **Typing Tutor** (`typing`) | 1.0.0 | app | Learn to touch type, row by row, and test your speed. |
+| **WebAssembly Runner** (`wasm`) | 1.0.0 | app | Open a .wasm module, see its imports and exports, run it or call its functions. |
 
 Packages are built by `packages/build.py` in the Quin OS source tree. Each `.qpk` is a tar archive with a `package.json`; `index.json` lists every package with its SHA-256, which Quin OS checks before installing, and `index.json.sig` is its signature: Quin OS uses the list only if that signature is good.
