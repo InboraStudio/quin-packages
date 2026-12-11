@@ -1,6 +1,6 @@
 {
   "name": "Quin OS Packages",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "format": 1,
   "packages": [
     {
@@ -409,6 +409,23 @@
       "sha256": "7a166be1fb650f8a2fabd7dc02d3eeadb29bb0bba9aa76243a1782d4495b13c2",
       "size": 1126400,
       "installed_size": 1118962,
+      "featured": true
+    },
+    {
+      "id": "quincord",
+      "name": "Quincord",
+      "version": "2.0.0",
+      "summary": "Discord on Quin OS: your servers, channels and direct messages, with your own account or a bot's.",
+      "description": "Sign in the way you do on discord.com: scan the QR code with the Discord app on your phone, or type your email and password (and your two-factor code if you use one). A bot token works too, and so does pasting your own account's token. Quincord remembers the sign-in until you sign out.\n\nYour servers sit down the left, then the channels of the one you pick, then the messages. Home lists your direct messages and group chats. Send messages, read replies, see images and files, save them to Pictures or Downloads, and get word suggestions as you type. New messages are fetched every few seconds; there is no voice or video.\n\nDiscord's terms don't allow third-party apps on user accounts, and Discord can lock an account that uses one. Bot accounts are fine. The terminal version, qcord, comes with Quin OS.",
+      "category": "Apps",
+      "kind": "app",
+      "changes": "2.0.0: sign in with your own Discord account (QR code, email and password with two-factor codes, or a token), direct messages and group chats, and a look much closer to Discord's. Quincord moved out of the base system into the Package Manager.",
+      "author": "Quin OS Team",
+      "file": "packages/quincord/quincord-2.0.0.qpk",
+      "icon": "packages/quincord/icon.png",
+      "sha256": "e04f6c6d2fc1b9c18a319b8a636507dbd9b051c3e50c2a7a6494eccc9d7c5eb3",
+      "size": 7311360,
+      "installed_size": 7299750,
       "featured": true
     },
     {
