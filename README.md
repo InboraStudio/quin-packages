@@ -18,11 +18,11 @@ pkg install blockball
 | **fortune** (`fortune`) | 1.0.0 | terminal | A random saying about code and making things. Run: fortune |
 | **weather** (`weather`) | 1.0.0 | terminal | Today's weather and a 3-day forecast, right in Terminal. Run: weather Tokyo |
 | **todo** (`todo`) | 1.0.0 | terminal | A to-do list that lives in Terminal. Run: todo add water the plants |
-| **pomo** (`pomo`) | 1.0.0 | terminal | A focus timer with a big countdown, a chime and a notification. Run: pomo |
-| **2048** (`2048`) | 1.0.0 | terminal | Slide the tiles, join equal numbers, reach 2048. Run: 2048 |
-| **matrix** (`matrix`) | 1.0.0 | terminal | Digital rain like the film, in any colour. Run: matrix |
-| **hexview** (`hexview`) | 1.0.0 | terminal | Browse any file as hex, with a text column and number inspector. Run: hexview FILE |
-| **musicviz** (`musicviz`) | 1.0.0 | terminal | A live spectrum of the music playing, right in the Terminal. Run: musicviz |
+| **pomo** (`pomo`) | 1.0.1 | terminal | A focus timer with a big countdown, a chime and a notification. Run: pomo |
+| **2048** (`2048`) | 1.0.1 | terminal | Slide the tiles, join equal numbers, reach 2048. Run: 2048 |
+| **matrix** (`matrix`) | 1.0.1 | terminal | Digital rain like the film, in any colour. Run: matrix |
+| **hexview** (`hexview`) | 1.0.1 | terminal | Browse any file as hex, with a text column and number inspector. Run: hexview FILE |
+| **musicviz** (`musicviz`) | 1.0.1 | terminal | A live spectrum of the music playing, right in the Terminal. Run: musicviz |
 | **Quincraft GPU (Mesa)** (`quincraft-gpu`) | 1.6.0 | terminal | Draw Quincraft with Mesa OpenGL (on the host GPU with make launch GL3D=1). Choose it in Settings > Graphics. |
 | **Quincraft** (`quincraft`) | 1.6.0 | app | A complete voxel sandbox: endless worlds, caves, survival, crafting, mobs and day and night. |
 | **QuinShift** (`quinshift`) | 1.1.0 | app | Drag a file, press Shift, drop it on a slice: convert it or work on it without opening an app. |
