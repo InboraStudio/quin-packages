@@ -551,6 +551,42 @@
       "featured": false
     },
     {
+      "id": "rust",
+      "name": "Rust",
+      "version": "1.99.1",
+      "summary": "The Rust language: rustc and cargo in Terminal, and Rust projects in Quin Studio.",
+      "description": "Rust 1.99 that runs on Quin OS itself: the rustc compiler, cargo, and the standard library. Type rustc or cargo in Terminal, or start a Rust project in Quin Studio from New from a Template (Hello Rust, Game of Life, Cargo Project). Studio gets Rust colours, an Outline of your functions, types and impl blocks, snippets, and Ctrl+R to build and run.\n\nPrograms come out as ordinary Quin programs: run them from Terminal or the File Manager. Crates from crates.io download the first time a Cargo project needs them.\n\nA large download (about 130 MB, 550 MB once installed).",
+      "category": "Tools",
+      "kind": "ext",
+      "changes": "First release.",
+      "author": "Quin OS Team",
+      "file": "packages/rust/rust-1.99.1.qpk.zst",
+      "icon": "packages/rust/icon.png",
+      "sha256": "3a176d224df38273d51f689ab48e5e395c7356727aff9718edfccc713d0281bb",
+      "size": 139862531,
+      "installed_size": 607412679,
+      "featured": true,
+      "parts": 5,
+      "compression": "zstd"
+    },
+    {
+      "id": "chess",
+      "name": "Chess",
+      "version": "1.0.0",
+      "summary": "Play chess against the computer.",
+      "description": "A chess board that follows your theme and accent colour.",
+      "category": "Games",
+      "kind": "app",
+      "changes": "Moved from the base system to the Package Manager.",
+      "author": "Quin OS Team",
+      "file": "packages/chess/chess-1.0.0.qpk",
+      "icon": "packages/chess/icon.png",
+      "sha256": "5a9826b581967eac3a5f3fb20a6ddb1958b1e84193d4d721b8f6170566d2b06a",
+      "size": 204800,
+      "installed_size": 200900,
+      "featured": false
+    },
+    {
       "id": "diskusage",
       "name": "Disk Usage",
       "version": "1.0.0",
@@ -568,6 +604,23 @@
       "featured": false
     },
     {
+      "id": "doom",
+      "name": "DOOM",
+      "version": "1.0.0",
+      "summary": "The DOOM shareware episode.",
+      "description": "Episode one of the 1993 DOOM shareware release, running on the doomgeneric port. The game data is included.",
+      "category": "Games",
+      "kind": "app",
+      "changes": "Moved from the base system to the Package Manager.",
+      "author": "Quin OS Team",
+      "file": "packages/doom/doom-1.0.0.qpk",
+      "icon": "packages/doom/icon.png",
+      "sha256": "b5710e1265287e36da311d1fc1af559e90e80ded4eb660de6b56880924ad97fb",
+      "size": 4843520,
+      "installed_size": 4833836,
+      "featured": false
+    },
+    {
       "id": "flashcards",
       "name": "Flashcards",
       "version": "1.0.1",
@@ -582,6 +635,23 @@
       "sha256": "c20fa0d9c70e596f6c268261d02e3bb1db40c3e46b8567db0d2b1aef05012b65",
       "size": 389120,
       "installed_size": 380394,
+      "featured": false
+    },
+    {
+      "id": "gameboy",
+      "name": "Game Boy",
+      "version": "1.0.0",
+      "summary": "A Game Boy emulator with free games.",
+      "description": "A Game Boy emulator (peanut-gb, MIT) with Libbet and the Magic Floor, Tobu Tobu Girl and 2048.",
+      "category": "Games",
+      "kind": "app",
+      "changes": "Moved from the base system to the Package Manager.",
+      "author": "Quin OS Team",
+      "file": "packages/gameboy/gameboy-1.0.0.qpk",
+      "icon": "packages/gameboy/icon.png",
+      "sha256": "3c4b2cb563bd038a6726cf38365913bde2dcaf24c3a86bff7ceae365059bbea4",
+      "size": 491520,
+      "installed_size": 480534,
       "featured": false
     },
     {
@@ -633,6 +703,23 @@
       "sha256": "67e13046b5005dd380d91c5306a626f3faa70ab6f7f0a0d8fd83357eb86e3085",
       "size": 122880,
       "installed_size": 93007,
+      "featured": false
+    },
+    {
+      "id": "nes",
+      "name": "NES",
+      "version": "1.0.0",
+      "summary": "A NES emulator with free homebrew games.",
+      "description": "A NES emulator (libxnes, MIT) with Nova the Squirrel, Mega Mountain, Thwaite and more homebrew games.",
+      "category": "Games",
+      "kind": "app",
+      "changes": "Moved from the base system to the Package Manager.",
+      "author": "Quin OS Team",
+      "file": "packages/nes/nes-1.0.0.qpk",
+      "icon": "packages/nes/icon.png",
+      "sha256": "b3ba250e3a924c8693b6d3ce0b60fa8b9cee039de64da0c71dfb1aa03aeaacd1",
+      "size": 624640,
+      "installed_size": 611175,
       "featured": false
     },
     {
@@ -721,6 +808,23 @@
       "sha256": "d2401a180450292c696583f28b33055ce93c395e0565137ad33b90f84d4a7c41",
       "size": 532480,
       "installed_size": 520967,
+      "featured": false
+    },
+    {
+      "id": "snake",
+      "name": "Snake",
+      "version": "1.0.0",
+      "summary": "The classic Snake game.",
+      "description": "Snake that scales with its window and follows your theme and accent colour.",
+      "category": "Games",
+      "kind": "app",
+      "changes": "Moved from the base system to the Package Manager.",
+      "author": "Quin OS Team",
+      "file": "packages/snake/snake-1.0.0.qpk",
+      "icon": "packages/snake/icon.png",
+      "sha256": "85c1d1fcdca79504ffc3ed84fb3b7e514e665162a0c7f0726c43216ca1a71b8b",
+      "size": 184320,
+      "installed_size": 174010,
       "featured": false
     },
     {
