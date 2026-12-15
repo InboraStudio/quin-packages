@@ -34,6 +34,7 @@ pkg install blockball
 | **RSS Reader** (`rss-reader`) | 1.0.1 | app | Follow news sites and blogs from one window, without visiting them. |
 | **Maps** (`maps`) | 1.0.1 | app | A street map of the world: drag, zoom, search for places and pin the ones you want to keep. |
 | **Quincord** (`quincord`) | 2.0.0 | app | Discord on Quin OS: your servers, channels and direct messages, with your own account or a bot's. |
+| **Quin Link** (`quinlink`) | 1.0.0 | app | Send files, text, pictures and sound between Quin OS and any computer or phone. |
 | **Media Demos** (`media-demos`) | 1.0.0 | app | Six small programs that show Quin OS's video, audio and font decoders at work. |
 | **Graphics Demos** (`graphics-demos`) | 1.0.0 | app | A spinning cube drawn three ways: Quin OS's OpenGL, its Vulkan, and the real Mesa. |
 | **PDF Viewer** (`pdf-viewer`) | 1.0.0 | app | Read PDF files and comic archives: zoom, search, follow links, copy text. |

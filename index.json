@@ -1,6 +1,6 @@
 {
   "name": "Quin OS Packages",
-  "updated": "2026-12-12",
+  "updated": "2026-12-15",
   "format": 1,
   "packages": [
     {
@@ -426,6 +426,23 @@
       "sha256": "e04f6c6d2fc1b9c18a319b8a636507dbd9b051c3e50c2a7a6494eccc9d7c5eb3",
       "size": 7311360,
       "installed_size": 7299750,
+      "featured": true
+    },
+    {
+      "id": "quinlink",
+      "name": "Quin Link",
+      "version": "1.0.0",
+      "summary": "Send files, text, pictures and sound between Quin OS and any computer or phone.",
+      "description": "Quin Link shows a code and a QR code. Type the code on the Quin Link website on any computer or phone (or scan the QR code) and the two are paired: drop files on the page, paste text or a picture, or record a voice note, and it shows up in Quin Link, where Save puts it in your Downloads folder. The other way round, Send file, Send clipboard, Record and Send text put things on the page for the browser to download.\n\nFiles can be up to 100 MB each. Everything goes over HTTPS, only the devices you pair can see it, and transfers are deleted after 24 hours. New code makes a fresh code at any time.",
+      "category": "Apps",
+      "kind": "app",
+      "changes": "First release.",
+      "author": "Quin OS Team",
+      "file": "packages/quinlink/quinlink-1.0.0.qpk",
+      "icon": "packages/quinlink/icon.png",
+      "sha256": "e19a62068bfde3fe4972db167cc95bd5cb008593d466215bac58f6c5a9e3edf2",
+      "size": 6502400,
+      "installed_size": 6495501,
       "featured": true
     },
     {
