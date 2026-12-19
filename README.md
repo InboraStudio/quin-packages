@@ -9,57 +9,57 @@ pkg install blockball
 
 | Package | Version | Kind | What it is |
 |---|---|---|---|
-| **Block Ball** (`blockball`) | 1.0.0 | app | A brick breaker with power-ups, combos and five level patterns. |
-| **Block Drop** (`blockdrop`) | 1.0.0 | app | Falling blocks with a ghost piece, hold, combos and levels. |
-| **SciCalc** (`scicalc`) | 1.0.0 | app | A scientific calculator that shows the answer as you type. |
-| **Vulkan Cube** (`vulkan-cube`) | 1.0.0 | app | Spinning 3D shapes drawn through Quin OS's Vulkan. |
-| **Hello Terminal** (`hello-terminal`) | 1.0.0 | terminal | A colourful tour of what the Quin terminal can draw. Run: hello-terminal |
-| **cowsay** (`cowsay`) | 1.0.0 | terminal | A cow (or Tux, a cat, a robot) says whatever you like. Run: cowsay hi |
-| **fortune** (`fortune`) | 1.0.0 | terminal | A random saying about code and making things. Run: fortune |
-| **weather** (`weather`) | 1.0.0 | terminal | Today's weather and a 3-day forecast, right in Terminal. Run: weather Tokyo |
-| **todo** (`todo`) | 1.0.0 | terminal | A to-do list that lives in Terminal. Run: todo add water the plants |
-| **pomo** (`pomo`) | 1.0.1 | terminal | A focus timer with a big countdown, a chime and a notification. Run: pomo |
-| **2048** (`2048`) | 1.0.1 | terminal | Slide the tiles, join equal numbers, reach 2048. Run: 2048 |
-| **matrix** (`matrix`) | 1.0.1 | terminal | Digital rain like the film, in any colour. Run: matrix |
-| **hexview** (`hexview`) | 1.0.1 | terminal | Browse any file as hex, with a text column and number inspector. Run: hexview FILE |
-| **musicviz** (`musicviz`) | 1.0.1 | terminal | A live spectrum of the music playing, right in the Terminal. Run: musicviz |
+| **Block Ball** (`blockball`) | 1.0.1 | app | A brick breaker with power-ups, combos and five level patterns. |
+| **Block Drop** (`blockdrop`) | 1.0.1 | app | Falling blocks with a ghost piece, hold, combos and levels. |
+| **SciCalc** (`scicalc`) | 1.0.1 | app | A scientific calculator that shows the answer as you type. |
+| **Vulkan Cube** (`vulkan-cube`) | 1.0.1 | app | Spinning 3D shapes drawn through Quin OS's Vulkan. |
+| **Hello Terminal** (`hello-terminal`) | 1.0.1 | terminal | A colourful tour of what the Quin terminal can draw. Run: hello-terminal |
+| **cowsay** (`cowsay`) | 1.0.1 | terminal | A cow (or Tux, a cat, a robot) says whatever you like. Run: cowsay hi |
+| **fortune** (`fortune`) | 1.0.1 | terminal | A random saying about code and making things. Run: fortune |
+| **weather** (`weather`) | 1.0.1 | terminal | Today's weather and a 3-day forecast, right in Terminal. Run: weather Tokyo |
+| **todo** (`todo`) | 1.0.1 | terminal | A to-do list that lives in Terminal. Run: todo add water the plants |
+| **pomo** (`pomo`) | 1.0.2 | terminal | A focus timer with a big countdown, a chime and a notification. Run: pomo |
+| **2048** (`2048`) | 1.0.2 | terminal | Slide the tiles, join equal numbers, reach 2048. Run: 2048 |
+| **matrix** (`matrix`) | 1.0.2 | terminal | Digital rain like the film, in any colour. Run: matrix |
+| **hexview** (`hexview`) | 1.0.2 | terminal | Browse any file as hex, with a text column and number inspector. Run: hexview FILE |
+| **musicviz** (`musicviz`) | 1.0.2 | terminal | A live spectrum of the music playing, right in the Terminal. Run: musicviz |
 | **Quincraft GPU (Mesa)** (`quincraft-gpu`) | 1.6.0 | terminal | Draw Quincraft with Mesa OpenGL (on the host GPU with make launch GL3D=1). Choose it in Settings > Graphics. |
 | **Quincraft** (`quincraft`) | 1.6.0 | app | A complete voxel sandbox: endless worlds, caves, survival, crafting, mobs and day and night. |
-| **QuinShift** (`quinshift`) | 1.1.0 | app | Drag a file, press Shift, drop it on a slice: convert it or work on it without opening an app. |
-| **Voice Recorder** (`voice-recorder`) | 1.1.1 | app | Record your voice, keep it as a WAV file and listen to it again. |
-| **Archive Manager** (`archiver`) | 1.0.0 | app | Look inside .zip, .tar and .tar.gz files, unpack all of it or only what you pick, and pack folders and files. |
-| **Notes** (`notes`) | 1.0.1 | app | Quick notes that save themselves, with search and pinning. |
-| **Calendar** (`calendar`) | 1.0.1 | app | A month at a glance, the day's agenda, repeating events and reminders. |
-| **Passwords** (`passwords`) | 1.0.1 | app | Keep your logins in a vault that only your master password opens. |
-| **RSS Reader** (`rss-reader`) | 1.0.1 | app | Follow news sites and blogs from one window, without visiting them. |
-| **Maps** (`maps`) | 1.0.1 | app | A street map of the world: drag, zoom, search for places and pin the ones you want to keep. |
-| **Quincord** (`quincord`) | 2.0.0 | app | Discord on Quin OS: your servers, channels and direct messages, with your own account or a bot's. |
-| **Quin Link** (`quinlink`) | 1.0.0 | app | Send files, text, pictures and sound between Quin OS and any computer or phone. |
-| **Media Demos** (`media-demos`) | 1.0.0 | app | Six small programs that show Quin OS's video, audio and font decoders at work. |
-| **Graphics Demos** (`graphics-demos`) | 1.0.0 | app | A spinning cube drawn three ways: Quin OS's OpenGL, its Vulkan, and the real Mesa. |
+| **QuinShift** (`quinshift`) | 1.1.1 | app | Drag a file, press Shift, drop it on a slice: convert it or work on it without opening an app. |
+| **Voice Recorder** (`voice-recorder`) | 1.1.2 | app | Record your voice, keep it as a WAV file and listen to it again. |
+| **Archive Manager** (`archiver`) | 1.1.0 | app | Look inside .zip, .7z, .rar and .tar.gz/.xz/.zst files, unpack all of it or only what you pick, and pack folders and files. |
+| **Notes** (`notes`) | 1.0.2 | app | Quick notes that save themselves, with search and pinning. |
+| **Calendar** (`calendar`) | 1.0.2 | app | A month at a glance, the day's agenda, repeating events and reminders. |
+| **Passwords** (`passwords`) | 1.0.2 | app | Keep your logins in a vault that only your master password opens. |
+| **RSS Reader** (`rss-reader`) | 1.0.2 | app | Follow news sites and blogs from one window, without visiting them. |
+| **Maps** (`maps`) | 1.0.2 | app | A street map of the world: drag, zoom, search for places and pin the ones you want to keep. |
+| **Quincord** (`quincord`) | 2.0.1 | app | Discord on Quin OS: your servers, channels and direct messages, with your own account or a bot's. |
+| **Quin Link** (`quinlink`) | 1.0.1 | app | Send files, text, pictures and sound between Quin OS and any computer or phone. |
+| **Media Demos** (`media-demos`) | 1.0.1 | app | Six small programs that show Quin OS's video, audio and font decoders at work. |
+| **Graphics Demos** (`graphics-demos`) | 1.0.1 | app | A spinning cube drawn three ways: Quin OS's OpenGL, its Vulkan, and the real Mesa. |
 | **PDF Viewer** (`pdf-viewer`) | 1.0.0 | app | Read PDF files and comic archives: zoom, search, follow links, copy text. |
-| **HD Audio Driver** (`hda-audio`) | 1.0.1 | driver | Sound for computers with Intel High Definition Audio -- nearly every PC since 2005. |
-| **Lua for Quin Studio** (`lang-lua`) | 1.0.0 | Studio extension | Lua colours, an outline, Ctrl+R to run, and a Hello Lua project for Quin Studio. |
-| **Python for Quin Studio** (`lang-python`) | 1.0.0 | Studio extension | Python colours and an Outline for Quin Studio (no interpreter on Quin OS yet). |
-| **Web Languages for Quin Studio** (`lang-web`) | 1.0.0 | Studio extension | JavaScript, JSON and CSS colours for Quin Studio. |
-| **Shell and Config Files for Quin Studio** (`lang-config`) | 1.0.0 | Studio extension | Shell scripts (Ctrl+R runs them), Makefiles, YAML, TOML and SQL in Quin Studio. |
+| **HD Audio Driver** (`hda-audio`) | 1.0.2 | driver | Sound for computers with Intel High Definition Audio -- nearly every PC since 2005. |
+| **Lua for Quin Studio** (`lang-lua`) | 1.0.1 | Studio extension | Lua colours, an outline, Ctrl+R to run, and a Hello Lua project for Quin Studio. |
+| **Python for Quin Studio** (`lang-python`) | 1.0.1 | Studio extension | Python colours and an Outline for Quin Studio (no interpreter on Quin OS yet). |
+| **Web Languages for Quin Studio** (`lang-web`) | 1.0.1 | Studio extension | JavaScript, JSON and CSS colours for Quin Studio. |
+| **Shell and Config Files for Quin Studio** (`lang-config`) | 1.0.1 | Studio extension | Shell scripts (Ctrl+R runs them), Makefiles, YAML, TOML and SQL in Quin Studio. |
 | **Rust** (`rust`) | 1.99.1 | Studio extension | The Rust language: rustc and cargo in Terminal, and Rust projects in Quin Studio. |
-| **Chess** (`chess`) | 1.0.0 | app | Play chess against the computer. |
-| **Disk Usage** (`diskusage`) | 1.0.0 | app | See what fills your disk, folder by folder, and clear out what you don't need. |
-| **DOOM** (`doom`) | 1.0.0 | app | The DOOM shareware episode. |
-| **Flashcards** (`flashcards`) | 1.0.1 | app | Learn anything with cards that come back just before you forget them. |
-| **Game Boy** (`gameboy`) | 1.0.0 | app | A Game Boy emulator with free games. |
-| **Habits** (`habits`) | 1.0.1 | app | Tick off daily habits and keep your streaks going. |
-| **Hex & Disk Inspector** (`inspector`) | 1.0.1 | app | Look at the bytes of any file, with the structure of disk images, programs and archives decoded beside them. |
-| **Lua Game Kit** (`lua-games`) | 1.0.0 | Studio extension | Make small games in Lua with LOVE: a platformer, a shooter and a breakout to start from, in Quin Studio. |
-| **NES** (`nes`) | 1.0.0 | app | A NES emulator with free homebrew games. |
-| **Network Monitor** (`netmon`) | 1.0.0 | app | Download and upload speed now, the last minute as a graph, and which apps use the network. |
-| **Piano** (`piano`) | 1.0.1 | app | A keyboard to play with the mouse or your computer keys, with five instruments and a recorder. |
-| **Puzzles** (`puzzles`) | 1.0.0 | app | Sudoku, Minesweeper, Solitaire and Nonograms in one window, with best times. |
-| **Realtek RTL8139 Ethernet Driver** (`rtl8139`) | 1.0.0 | driver | Wired networking for the Realtek RTL8139, the 10/100 Ethernet card of many older PCs. |
-| **Sheets** (`sheets`) | 1.0.1 | app | A spreadsheet with formulas, number formats and CSV files. |
-| **Snake** (`snake`) | 1.0.0 | app | The classic Snake game. |
-| **Typing Tutor** (`typing`) | 1.0.0 | app | Learn to touch type, row by row, and test your speed. |
-| **WebAssembly Runner** (`wasm`) | 1.0.1 | app | Open a .wasm module, see its imports and exports, run it or call its functions. |
+| **Chess** (`chess`) | 1.0.1 | app | Play chess against the computer. |
+| **Disk Usage** (`diskusage`) | 1.0.1 | app | See what fills your disk, folder by folder, and clear out what you don't need. |
+| **DOOM** (`doom`) | 1.0.1 | app | The DOOM shareware episode. |
+| **Flashcards** (`flashcards`) | 1.0.2 | app | Learn anything with cards that come back just before you forget them. |
+| **Game Boy** (`gameboy`) | 1.0.1 | app | A Game Boy emulator with free games. |
+| **Habits** (`habits`) | 1.0.2 | app | Tick off daily habits and keep your streaks going. |
+| **Hex & Disk Inspector** (`inspector`) | 1.0.2 | app | Look at the bytes of any file, with the structure of disk images, programs and archives decoded beside them. |
+| **Lua Game Kit** (`lua-games`) | 1.0.1 | Studio extension | Make small games in Lua with LOVE: a platformer, a shooter and a breakout to start from, in Quin Studio. |
+| **NES** (`nes`) | 1.0.1 | app | A NES emulator with free homebrew games. |
+| **Network Monitor** (`netmon`) | 1.0.1 | app | Download and upload speed now, the last minute as a graph, and which apps use the network. |
+| **Piano** (`piano`) | 1.0.2 | app | A keyboard to play with the mouse or your computer keys, with five instruments and a recorder. |
+| **Puzzles** (`puzzles`) | 1.0.1 | app | Sudoku, Minesweeper, Solitaire and Nonograms in one window, with best times. |
+| **Realtek RTL8139 Ethernet Driver** (`rtl8139`) | 1.0.1 | driver | Wired networking for the Realtek RTL8139, the 10/100 Ethernet card of many older PCs. |
+| **Sheets** (`sheets`) | 1.0.2 | app | A spreadsheet with formulas, number formats and CSV files. |
+| **Snake** (`snake`) | 1.0.1 | app | The classic Snake game. |
+| **Typing Tutor** (`typing`) | 1.0.1 | app | Learn to touch type, row by row, and test your speed. |
+| **WebAssembly Runner** (`wasm`) | 1.0.2 | app | Open a .wasm module, see its imports and exports, run it or call its functions. |
 
 Packages are built by `packages/build.py` in the Quin OS source tree. Each `.qpk` is a tar archive with a `package.json`; `index.json` lists every package with its SHA-256, which Quin OS checks before installing, and `index.json.sig` is its signature: Quin OS uses the list only if that signature is good.
