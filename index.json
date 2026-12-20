@@ -1,6 +1,6 @@
 {
   "name": "Quin OS Packages",
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "format": 1,
   "packages": [
     {
@@ -877,6 +877,28 @@
       "size": 307200,
       "installed_size": 297403,
       "featured": false
+    },
+    {
+      "id": "vpn",
+      "name": "Quin VPN",
+      "version": "1.0.0",
+      "summary": "Your WireGuard connections on a map, one click to connect.",
+      "description": "Quin VPN sends your traffic through a server you choose, encrypted with WireGuard. Pick a connection, see it on the map, press Connect. While it is on you see the route, the speed both ways and the server's details, and names are looked up by the VPN's own DNS.\n\nIt needs a server. Paste or open the WireGuard config your provider gives you (Proton VPN has free ones; Mullvad, IVPN and others sell them), or set up your own: Quin makes the keys. A preview shows what a config does before you add it.\n\nIf the server stops answering, traffic waits instead of leaving unprotected. The tunnel carries IPv4; while all traffic goes through it, IPv6 is off. It stays up when you close the window.\n\nNeeds the Quin OS version of December 2026 or later.",
+      "category": "Tools",
+      "kind": "app",
+      "changes": "First release.",
+      "author": "Quin OS Team",
+      "file": "packages/vpn/vpn-1.0.0.qpk",
+      "icon": "packages/vpn/icon.png",
+      "sha256": "e3a17476cb5c282a59335953dc425f0019f685d779e24dccf9a4623c74359abf",
+      "size": 419840,
+      "installed_size": 405363,
+      "featured": true,
+      "shots": [
+        "packages/vpn/shot1.png",
+        "packages/vpn/shot2.png",
+        "packages/vpn/shot3.png"
+      ]
     },
     {
       "id": "wasm",
