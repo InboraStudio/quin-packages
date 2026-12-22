@@ -1,6 +1,6 @@
 {
   "name": "Quin OS Packages",
-  "updated": "2026-12-20",
+  "updated": "2026-12-23",
   "format": 1,
   "packages": [
     {
@@ -774,6 +774,25 @@
       "featured": false
     },
     {
+      "id": "notepadpp",
+      "name": "Notepad++",
+      "version": "1.0.0",
+      "summary": "The Windows text and code editor. Needs Windows Apps.",
+      "description": "The real Notepad++ for Windows, running in a Quin window. Tabs, colours for more than 80 programming languages, search and replace with patterns, macros and themes.\n\nInstall Windows Apps first: it is what runs Windows programs here. The first start can take a minute. After that Notepad++ is also listed in Windows Apps.\n\nNotepad++ is free software by Don Ho and others under the GNU GPL. The licence is in the package, and the source code is at github.com/notepad-plus-plus/notepad-plus-plus.",
+      "category": "Apps",
+      "kind": "app",
+      "changes": "First release.",
+      "author": "Quin OS Team",
+      "file": "packages/notepadpp/notepadpp-1.0.0.qpk.zst",
+      "icon": "packages/notepadpp/icon.png",
+      "sha256": "50722ffaf07d725e8041ba3ad357522bdc7438b6495122093a45eacca7df75c6",
+      "size": 6080581,
+      "installed_size": 26232969,
+      "featured": true,
+      "parts": 1,
+      "compression": "zstd"
+    },
+    {
       "id": "piano",
       "name": "Piano",
       "version": "1.0.2",
@@ -916,6 +935,25 @@
       "size": 634880,
       "installed_size": 626789,
       "featured": false
+    },
+    {
+      "id": "wine",
+      "name": "Windows Apps",
+      "version": "1.0.0",
+      "summary": "Open Windows programs (.exe) in windows of their own.",
+      "description": "Runs programs made for Windows, without Windows. Double-click a .exe in the File Manager and it opens in a Quin window. Programs you install show up in the app launcher with their own icons, and Windows Apps lists them all: open, remove, or reset everything.\n\nIt is Wine 11 with a display and sound driver for Quin OS. What works: 64-bit programs with ordinary windows, such as Notepad++, and Direct3D 9 to 11 on the graphics card. What doesn't yet: 32-bit programs (many installers are), and programs that need Vulkan, Direct3D 12 or .NET.\n\nA Windows program can read and change the files in your folders, like any other program you run. Open only ones you trust.\n\nWine is free software under the GNU LGPL. Its licence and our changes to it are in the package, in wine-source.\n\nThe first program can take a minute to open while Windows is set up. Needs the Quin OS version of late December 2026 or later.",
+      "category": "Tools",
+      "kind": "app",
+      "changes": "First release.",
+      "author": "Quin OS Team",
+      "file": "packages/wine/wine-1.0.0.qpk.zst",
+      "icon": "packages/wine/icon.png",
+      "sha256": "0b7add93464abecfdd93bc3d3ce2c29329c5023e414ffdd6cc621a3eb7045cbb",
+      "size": 35139203,
+      "installed_size": 238112196,
+      "featured": true,
+      "parts": 2,
+      "compression": "zstd"
     }
   ]
 }

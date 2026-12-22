@@ -54,6 +54,7 @@ pkg install blockball
 | **Lua Game Kit** (`lua-games`) | 1.0.1 | Studio extension | Make small games in Lua with LOVE: a platformer, a shooter and a breakout to start from, in Quin Studio. |
 | **NES** (`nes`) | 1.0.1 | app | A NES emulator with free homebrew games. |
 | **Network Monitor** (`netmon`) | 1.0.1 | app | Download and upload speed now, the last minute as a graph, and which apps use the network. |
+| **Notepad++** (`notepadpp`) | 1.0.0 | app | The Windows text and code editor. Needs Windows Apps. |
 | **Piano** (`piano`) | 1.0.2 | app | A keyboard to play with the mouse or your computer keys, with five instruments and a recorder. |
 | **Puzzles** (`puzzles`) | 1.0.1 | app | Sudoku, Minesweeper, Solitaire and Nonograms in one window, with best times. |
 | **Realtek RTL8139 Ethernet Driver** (`rtl8139`) | 1.0.1 | driver | Wired networking for the Realtek RTL8139, the 10/100 Ethernet card of many older PCs. |
@@ -62,5 +63,6 @@ pkg install blockball
 | **Typing Tutor** (`typing`) | 1.0.1 | app | Learn to touch type, row by row, and test your speed. |
 | **Quin VPN** (`vpn`) | 1.0.0 | app | Your WireGuard connections on a map, one click to connect. |
 | **WebAssembly Runner** (`wasm`) | 1.0.2 | app | Open a .wasm module, see its imports and exports, run it or call its functions. |
+| **Windows Apps** (`wine`) | 1.0.0 | app | Open Windows programs (.exe) in windows of their own. |
 
 Packages are built by `packages/build.py` in the Quin OS source tree. Each `.qpk` is a tar archive with a `package.json`; `index.json` lists every package with its SHA-256, which Quin OS checks before installing, and `index.json.sig` is its signature: Quin OS uses the list only if that signature is good.
