@@ -44,6 +44,7 @@ pkg install blockball
 | **Web Languages for Quin Studio** (`lang-web`) | 1.0.1 | Studio extension | JavaScript, JSON and CSS colours for Quin Studio. |
 | **Shell and Config Files for Quin Studio** (`lang-config`) | 1.0.1 | Studio extension | Shell scripts (Ctrl+R runs them), Makefiles, YAML, TOML and SQL in Quin Studio. |
 | **Rust** (`rust`) | 1.99.1 | Studio extension | The Rust language: rustc and cargo in Terminal, and Rust projects in Quin Studio. |
+| **Assistant** (`assistant`) | 2.0.0 | app | Chat with Google's Gemini, using your own free key. |
 | **Chess** (`chess`) | 1.0.1 | app | Play chess against the computer. |
 | **Disk Usage** (`diskusage`) | 1.0.1 | app | See what fills your disk, folder by folder, and clear out what you don't need. |
 | **DOOM** (`doom`) | 1.0.1 | app | The DOOM shareware episode. |

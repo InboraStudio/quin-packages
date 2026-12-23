@@ -604,6 +604,28 @@
       "compression": "zstd"
     },
     {
+      "id": "assistant",
+      "name": "Assistant",
+      "version": "2.0.0",
+      "summary": "Chat with Google's Gemini, using your own free key.",
+      "description": "Ask something and the answer appears as it is written, set like a page: headings, lists, tables, links that open in the Browser, and code in colour with a Copy button. Your chats are kept in a list you can search, rename and delete.\n\nYou can edit an earlier message, ask for another answer, stop one halfway, or pick the Gemini model. Enter sends, Shift+Enter starts a new line, Ctrl+N is a new chat, Ctrl+B hides the list, Ctrl+K searches it.\n\nIt needs a Gemini API key, free from Google AI Studio; the app takes you there. The key and your chats stay on this computer in ~/.assistant. What you write is sent to Google to be answered.",
+      "category": "Apps",
+      "kind": "app",
+      "changes": "Redesigned from scratch: saved chats, a list with search, a box that grows as you type, tables and coloured code, editing and retrying. A key you saved before still works.",
+      "author": "Quin OS Team",
+      "file": "packages/assistant/assistant-2.0.0.qpk",
+      "icon": "packages/assistant/icon.png",
+      "sha256": "f7e7ee1e6eec6b65b2dcd2c38ed9dac035851f764cab3c48aabb76c9240b2279",
+      "size": 491520,
+      "installed_size": 480998,
+      "featured": true,
+      "shots": [
+        "packages/assistant/shot1.png",
+        "packages/assistant/shot2.png",
+        "packages/assistant/shot3.png"
+      ]
+    },
+    {
       "id": "chess",
       "name": "Chess",
       "version": "1.0.1",
