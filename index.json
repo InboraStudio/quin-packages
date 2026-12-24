@@ -1,6 +1,6 @@
 {
   "name": "Quin OS Packages",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "format": 1,
   "packages": [
     {
@@ -626,6 +626,25 @@
       ]
     },
     {
+      "id": "blender",
+      "name": "Blender",
+      "version": "3.6.23",
+      "summary": "3D modeling, animation, Eevee and CPU Cycles. Needs Windows Apps.",
+      "description": "The real Blender 3.6.23 LTS for Windows, running in a Quin window. Tested with a graphics card: viewport orbit, mesh editing, Material Preview, Rendered view, Eevee F12 renders, CPU Cycles renders and saving through the file dialog. Opens in about 15 seconds; first material compile can pause briefly while Mesa compiles shaders.\n\nInstall Windows Apps (1.2.0 or newer) first: it is what runs Windows programs here. Blender 3.6 is used because Blender 4.0+ requires OpenGL 4.3 while Quin offers 4.2. Includes quin_pointer.py in 3.6/scripts/startup/ to disable Continuous Grab (since Quin does not allow pointer warping).\n\nTo keep the download smaller, debug symbols (.pdb) and GPU Cycles kernels (CUDA/OptiX/HIP) are left out because Cycles uses CPU rendering here.\n\nBlender is free software under the GNU GPLv3. The licences are in license/ and copyright.txt, and the source code is at projects.blender.org/blender/blender.",
+      "category": "Graphics",
+      "kind": "app",
+      "changes": "First release (Blender 3.6.23 LTS portable x64 with quin_pointer.py startup script).",
+      "author": "Quin OS Team",
+      "file": "packages/blender/blender-3.6.23.qpk.zst",
+      "icon": "packages/blender/icon.png",
+      "sha256": "a45ee53899c0d38c214852931777b72f0fcd9ac33461192c97d4213299ac1102",
+      "size": 193629651,
+      "installed_size": 690826587,
+      "featured": true,
+      "parts": 7,
+      "compression": "zstd"
+    },
+    {
       "id": "chess",
       "name": "Chess",
       "version": "1.0.1",
@@ -815,6 +834,25 @@
       "compression": "zstd"
     },
     {
+      "id": "obs",
+      "name": "OBS Studio",
+      "version": "33.0.3",
+      "summary": "Record and stream the screen, windows and sound. Needs Windows Apps.",
+      "description": "The real OBS Studio 33.0.3 for Windows, running in a Quin window. Tested with Display Capture (including the mouse pointer), Window Capture of Windows programs, Desktop Audio, microphones, H.264/AAC MP4 recording and RTMP streaming at up to 60 FPS with a graphics card.\n\nInstall Windows Apps (1.2.0 or newer) first: it is what runs Windows programs here. At start, OBS says it is not meant to run in Wine; choose Launch Anyway.\n\nTo keep the download small and fast, debug symbols (.pdb) and the Chromium Browser Source plugin (obs-browser) are left out. What doesn't work yet: Quin native windows in Window Capture (use Display Capture and crop it), Game Capture, GPU encoders (uses x264 CPU encoding), cameras, and online service lists/auto-update (use a stream key).\n\nOBS Studio is free software under the GNU GPLv2. The licence is in data/obs-studio/license/gplv2.txt, and the source code is at github.com/obsproject/obs-studio.",
+      "category": "Apps",
+      "kind": "app",
+      "changes": "First release (OBS Studio 33.0.3 portable x64 without debug symbols or obs-browser).",
+      "author": "Quin OS Team",
+      "file": "packages/obs/obs-33.0.3.qpk.zst",
+      "icon": "packages/obs/icon.png",
+      "sha256": "95777b8034a66e77cb7c49d7cadc0171f7a8b4cf83a90c02fff87428476e0c14",
+      "size": 35266153,
+      "installed_size": 120608426,
+      "featured": true,
+      "parts": 2,
+      "compression": "zstd"
+    },
+    {
       "id": "piano",
       "name": "Piano",
       "version": "1.0.2",
@@ -961,18 +999,18 @@
     {
       "id": "wine",
       "name": "Windows Apps",
-      "version": "1.0.1",
+      "version": "1.2.0",
       "summary": "Open Windows programs (.exe) in windows of their own.",
-      "description": "Runs programs made for Windows, without Windows. Double-click a .exe in the File Manager and it opens in a Quin window. Programs you install show up in the app launcher with their own icons, and Windows Apps lists them all: open, remove, or reset everything.\n\nIt is Wine 11 with a display and sound driver for Quin OS. What works: 64-bit programs with ordinary windows, such as Notepad++, and Direct3D 9 to 11 on the graphics card. What doesn't yet: 32-bit programs (many installers are), and programs that need Vulkan, Direct3D 12 or .NET.\n\nA Windows program can read and change the files in your folders, like any other program you run. Open only ones you trust.\n\nWine is free software under the GNU LGPL. Its licence and our changes to it are in the package, in wine-source.\n\nThe first program can take a minute to open while Windows is set up. Needs the Quin OS version of late December 2026 or later.",
+      "description": "Runs programs made for Windows, without Windows. Double-click a .exe in the File Manager and it opens in a Quin window. Programs you install show up in the app launcher with their own icons, and Windows Apps lists them all: open, remove, or reset everything.\n\nIt is Wine 11 with a display and sound driver for Quin OS. What works: 64-bit programs with ordinary windows, such as Notepad++, Direct3D 9 to 11 on the graphics card, Blender 3.6 and recording the screen with OBS Studio. What doesn't yet: 32-bit programs (many installers are), and programs that need Vulkan, Direct3D 12 or .NET.\n\nA Windows program can read and change the files in your folders, like any other program you run. Open only ones you trust.\n\nWine is free software under the GNU LGPL. Its licence and our changes to it are in the package, in wine-source.\n\nThe first program can take a minute to open while Windows is set up. Needs the Quin OS version of late December 2026 or later.",
       "category": "Tools",
       "kind": "app",
-      "changes": "Notepad++ is in the list with a Get button until you have it, then it opens from there. Notepad, WordPad, Minesweeper and the Command Prompt are listed too. A 32-bit installer now says what to do instead.",
+      "changes": "Blender 3.6 support: fixed the hang in GetLogicalDrives (narrow syscall arguments, patch 0010) and included the Mesa virgl libEGL fixes for NVIDIA hosts. App container name registration added (patch 0011, used by Firefox). Also includes all OBS Studio 33.0.3 fixes: Display Capture, Window Capture, sRGB preview colors, desktop audio and microphone recording, and Qt 6 support. Needs the Quin OS version after Alpha 2.5.",
       "author": "Quin OS Team",
-      "file": "packages/wine/wine-1.0.1.qpk.zst",
+      "file": "packages/wine/wine-1.2.0.qpk.zst",
       "icon": "packages/wine/icon.png",
-      "sha256": "862416f659c4c3e20a1353eed6f0c9b21c145998e30fa8d0f1324cc0c4579534",
-      "size": 35164840,
-      "installed_size": 238178294,
+      "sha256": "da6545f658c9d5364ec204654f680cae50eed1e575639ee95f12363a1eed130d",
+      "size": 35216624,
+      "installed_size": 238349959,
       "featured": true,
       "parts": 2,
       "compression": "zstd"

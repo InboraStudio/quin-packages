@@ -45,6 +45,7 @@ pkg install blockball
 | **Shell and Config Files for Quin Studio** (`lang-config`) | 1.0.1 | Studio extension | Shell scripts (Ctrl+R runs them), Makefiles, YAML, TOML and SQL in Quin Studio. |
 | **Rust** (`rust`) | 1.99.1 | Studio extension | The Rust language: rustc and cargo in Terminal, and Rust projects in Quin Studio. |
 | **Assistant** (`assistant`) | 2.0.0 | app | Chat with Google's Gemini, using your own free key. |
+| **Blender** (`blender`) | 3.6.23 | app | 3D modeling, animation, Eevee and CPU Cycles. Needs Windows Apps. |
 | **Chess** (`chess`) | 1.0.1 | app | Play chess against the computer. |
 | **Disk Usage** (`diskusage`) | 1.0.1 | app | See what fills your disk, folder by folder, and clear out what you don't need. |
 | **DOOM** (`doom`) | 1.0.1 | app | The DOOM shareware episode. |
@@ -56,6 +57,7 @@ pkg install blockball
 | **NES** (`nes`) | 1.0.1 | app | A NES emulator with free homebrew games. |
 | **Network Monitor** (`netmon`) | 1.0.1 | app | Download and upload speed now, the last minute as a graph, and which apps use the network. |
 | **Notepad++** (`notepadpp`) | 1.0.0 | app | The Windows text and code editor. Needs Windows Apps. |
+| **OBS Studio** (`obs`) | 33.0.3 | app | Record and stream the screen, windows and sound. Needs Windows Apps. |
 | **Piano** (`piano`) | 1.0.2 | app | A keyboard to play with the mouse or your computer keys, with five instruments and a recorder. |
 | **Puzzles** (`puzzles`) | 1.0.1 | app | Sudoku, Minesweeper, Solitaire and Nonograms in one window, with best times. |
 | **Realtek RTL8139 Ethernet Driver** (`rtl8139`) | 1.0.1 | driver | Wired networking for the Realtek RTL8139, the 10/100 Ethernet card of many older PCs. |
@@ -64,6 +66,6 @@ pkg install blockball
 | **Typing Tutor** (`typing`) | 1.0.1 | app | Learn to touch type, row by row, and test your speed. |
 | **Quin VPN** (`vpn`) | 1.0.0 | app | Your WireGuard connections on a map, one click to connect. |
 | **WebAssembly Runner** (`wasm`) | 1.0.2 | app | Open a .wasm module, see its imports and exports, run it or call its functions. |
-| **Windows Apps** (`wine`) | 1.0.1 | app | Open Windows programs (.exe) in windows of their own. |
+| **Windows Apps** (`wine`) | 1.2.0 | app | Open Windows programs (.exe) in windows of their own. |
 
 Packages are built by `packages/build.py` in the Quin OS source tree. Each `.qpk` is a tar archive with a `package.json`; `index.json` lists every package with its SHA-256, which Quin OS checks before installing, and `index.json.sig` is its signature: Quin OS uses the list only if that signature is good.
