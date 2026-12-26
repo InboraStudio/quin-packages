@@ -60,6 +60,7 @@ pkg install blockball
 | **Notepad++** (`notepadpp`) | 1.0.0 | app | The Windows text and code editor. Needs Windows Apps. |
 | **OBS Studio** (`obs`) | 33.0.3 | app | Record and stream the screen, windows and sound. Needs Windows Apps. |
 | **Piano** (`piano`) | 1.0.2 | app | A keyboard to play with the mouse or your computer keys, with five instruments and a recorder. |
+| **PostgreSQL** (`postgresql`) | 18.7.0 | app | The PostgreSQL database server, with psql in the Terminal. |
 | **Puzzles** (`puzzles`) | 1.0.1 | app | Sudoku, Minesweeper, Solitaire and Nonograms in one window, with best times. |
 | **Realtek RTL8139 Ethernet Driver** (`rtl8139`) | 1.0.1 | driver | Wired networking for the Realtek RTL8139, the 10/100 Ethernet card of many older PCs. |
 | **Sheets** (`sheets`) | 1.0.2 | app | A spreadsheet with formulas, number formats and CSV files. |

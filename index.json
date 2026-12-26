@@ -889,6 +889,25 @@
       "featured": false
     },
     {
+      "id": "postgresql",
+      "name": "PostgreSQL",
+      "version": "18.7.0",
+      "summary": "The PostgreSQL database server, with psql in the Terminal.",
+      "description": "PostgreSQL 18, the free SQL database, running on this computer. Open it once: it makes a folder for your databases (PostgreSQL in your home folder), starts the server and opens psql in the Terminal, ready for SQL.\n\nThat first start also adds the commands to the Terminal: psql, createdb, pg_dump, pg_restore, pgbench and the rest. pgserver stop stops the server, pgserver start starts it again, and pgserver help lists what else it can do. The server does not start by itself with the computer.\n\nOnly this computer can reach the server, and no password is set. In the Terminal your own account gets in without one. Programs that connect to 127.0.0.1 need one: type \\password in psql to choose it.\n\nRemoving the package leaves your databases where they are. Not included: SSL, ICU collations, the JIT compiler, and functions written in Perl, Python or Tcl. PL/pgSQL and the usual extensions are there.\n\nPostgreSQL is free software under the PostgreSQL Licence. The licences and our changes are in the package, in postgresql-source.",
+      "category": "Tools",
+      "kind": "app",
+      "changes": "First release.",
+      "author": "Quin OS Team",
+      "file": "packages/postgresql/postgresql-18.7.0.qpk.zst",
+      "icon": "packages/postgresql/icon.png",
+      "sha256": "b0738d42aec49e73c4c6e951db979784885c1d18140a16529cf26ef9144bfb24",
+      "size": 5961699,
+      "installed_size": 22509890,
+      "featured": true,
+      "parts": 1,
+      "compression": "zstd"
+    },
+    {
       "id": "puzzles",
       "name": "Puzzles",
       "version": "1.0.1",
