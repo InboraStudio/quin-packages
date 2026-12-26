@@ -55,6 +55,7 @@ pkg install blockball
 | **Godot** (`godot`) | 4.8.0 | app | Make 2D and 3D games: the Godot editor and engine. |
 | **Habits** (`habits`) | 1.0.2 | app | Tick off daily habits and keep your streaks going. |
 | **Hex & Disk Inspector** (`inspector`) | 1.0.2 | app | Look at the bytes of any file, with the structure of disk images, programs and archives decoded beside them. |
+| **Kdenlive** (`kdenlive`) | 26.12.0 | app | Edit videos on a timeline. Needs Windows Apps and a 3D graphics card. |
 | **llama.cpp** (`llama-cpp`) | 1.2.0 | app | Chat with an AI model on this computer, without internet. |
 | **Lua Game Kit** (`lua-games`) | 1.0.1 | Studio extension | Make small games in Lua with LOVE: a platformer, a shooter and a breakout to start from, in Quin Studio. |
 | **NES** (`nes`) | 1.0.1 | app | A NES emulator with free homebrew games. |

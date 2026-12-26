@@ -802,6 +802,25 @@
       "featured": false
     },
     {
+      "id": "kdenlive",
+      "name": "Kdenlive",
+      "version": "26.12.0",
+      "summary": "Edit videos on a timeline. Needs Windows Apps and a 3D graphics card.",
+      "description": "The real Kdenlive 26.12.0 video editor for Windows, running in a Quin window. Tested: importing video and sound, cutting and moving clips, transitions, titles, preview with sound, saving and opening projects, and rendering to MP4 (H.264/AAC).\n\nInstall Windows Apps (1.2.0 or newer) first: it is what runs Windows programs here. Kdenlive needs a 3D graphics card, 650 MB on the disk and about 1 GB of free memory, and takes about 15 seconds to open. The first time, the Start Editing button looks grey, but it works. If the window opens partly outside the screen, double-click its title bar.\n\nWith Alpha 2.14 and older the preview is not smooth: 9 to 13 pictures a second in Full HD. Rendered videos are not affected. File windows don't list the drives: your folders are under Z:, home, user. Not tried yet, so don't count on them: recording from the screen, a camera or a microphone, rendering with the graphics card, and speech to text.\n\nKdenlive is free software under the GNU GPLv3. Its FFmpeg is the GPL build from github.com/FFmpeg-Builds. toolchain/SOURCES.txt says where all the source code is, and the licences lie beside it.",
+      "category": "Apps",
+      "kind": "app",
+      "changes": "First release.",
+      "author": "Quin OS Team",
+      "file": "packages/kdenlive/kdenlive-26.12.0.qpk.zst",
+      "icon": "packages/kdenlive/icon.png",
+      "sha256": "d494216ffd00316276daea4e61908fa2b0673bae9f2d7c9def29a3474bd7bd42",
+      "size": 171051718,
+      "installed_size": 642837787,
+      "featured": true,
+      "parts": 6,
+      "compression": "zstd"
+    },
+    {
       "id": "llama-cpp",
       "name": "llama.cpp",
       "version": "1.2.0",
