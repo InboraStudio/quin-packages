@@ -1,6 +1,6 @@
 {
   "name": "Quin OS Packages",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "format": 1,
   "packages": [
     {
@@ -781,6 +781,25 @@
       "size": 532480,
       "installed_size": 522344,
       "featured": false
+    },
+    {
+      "id": "llama-cpp",
+      "name": "llama.cpp",
+      "version": "1.2.0",
+      "summary": "Chat with an AI model on this computer, without internet.",
+      "description": "llama.cpp runs language models on the processor. Nothing you type leaves the computer.\n\nNo model comes with it. The app lists a few small ones with an open licence, shows the size and the licence, and downloads the one you pick. After that it needs no internet. Any other .gguf file works too: put it in Models in your home folder, or double-click it.\n\nYou chat in Terminal, or on a page in the Browser when it has the Ladybird engine. The first start also adds the commands llama-cli, llama-server and llama-bench to Terminal. The server answers on 127.0.0.1 only.\n\nA small model answers simple questions and gets facts wrong now and then. A bigger one is better and slower, and needs as much free memory as its file is big. The graphics card is not used.\n\nllama.cpp is free software under the MIT licence. Its licences and our changes are in the package, in llama-source.",
+      "category": "Tools",
+      "kind": "app",
+      "changes": "First release.",
+      "author": "Quin OS Team",
+      "file": "packages/llama-cpp/llama-cpp-1.2.0.qpk.zst",
+      "icon": "packages/llama-cpp/icon.png",
+      "sha256": "bf4e641c5ae84d15978e471ee79e6ad1c964b6f98cd6175f3a44c955c4383578",
+      "size": 10797375,
+      "installed_size": 43757214,
+      "featured": true,
+      "parts": 1,
+      "compression": "zstd"
     },
     {
       "id": "lua-games",
