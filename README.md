@@ -47,6 +47,7 @@ pkg install blockball
 | **Assistant** (`assistant`) | 2.0.0 | app | Chat with Google's Gemini, using your own free key. |
 | **Blender** (`blender`) | 3.6.23 | app | 3D modeling, animation, Eevee and CPU Cycles. Needs Windows Apps. |
 | **Chess** (`chess`) | 1.0.1 | app | Play chess against the computer. |
+| **Clang** (`clang`) | 23.1.8 | terminal | The Clang compiler for C and C++, with the LLD linker. |
 | **Disk Usage** (`diskusage`) | 1.0.1 | app | See what fills your disk, folder by folder, and clear out what you don't need. |
 | **DOOM** (`doom`) | 1.0.1 | app | The DOOM shareware episode. |
 | **Flashcards** (`flashcards`) | 1.0.2 | app | Learn anything with cards that come back just before you forget them. |

@@ -662,6 +662,25 @@
       "featured": false
     },
     {
+      "id": "clang",
+      "name": "Clang",
+      "version": "23.1.8",
+      "summary": "The Clang compiler for C and C++, with the LLD linker.",
+      "description": "Clang 23.1.8 that runs on Quin OS itself. Type clang hello.c -o hello in Terminal and run ./hello. clang++ does the same for C++, up to C++23, with the whole standard library: exceptions, threads, files, format.\n\nIn the package: clang, clang++, the ld.lld linker, llvm-ar, clang-format, and llvm, which starts the other tools (llvm objdump -d program). The C and C++ headers and libraries are included, so nothing else is needed. Makefiles work: make CC=clang CXX=clang++.\n\nFor programs with Quin windows add -no-pie -lquinui -lquingui. What is missing: a debugger, the address sanitizer and its relatives, and other processors than x86-64.\n\nAbout 30 MB to download, 130 MB once installed. LLVM is free software under the Apache 2.0 licence with LLVM exceptions; the licences and our changes are in the package.",
+      "category": "Tools",
+      "kind": "tool",
+      "changes": "First release.",
+      "author": "Quin OS Team",
+      "file": "packages/clang/clang-23.1.8.qpk.zst",
+      "icon": "packages/clang/icon.png",
+      "sha256": "52d64edec174c215496aa89c017a861bd49658e06d59e75c980ebc8c37f10183",
+      "size": 30691368,
+      "installed_size": 127327810,
+      "featured": true,
+      "parts": 1,
+      "compression": "zstd"
+    },
+    {
       "id": "diskusage",
       "name": "Disk Usage",
       "version": "1.0.1",
