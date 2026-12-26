@@ -1,6 +1,6 @@
 {
   "name": "Quin OS Packages",
-  "updated": "2026-12-24",
+  "updated": "2026-12-26",
   "format": 1,
   "packages": [
     {
@@ -728,6 +728,25 @@
       "size": 450560,
       "installed_size": 436406,
       "featured": false
+    },
+    {
+      "id": "godot",
+      "name": "Godot",
+      "version": "4.8.0",
+      "summary": "Make 2D and 3D games: the Godot editor and engine.",
+      "description": "Godot 4.8, the free game engine, running as a Quin program. Build scenes in the editor, write GDScript, press F5 and your game opens in a window of its own. Double-click a project.godot file in the File Manager to open that project.\n\nIt draws with OpenGL on the graphics card (Godot calls this the Compatibility renderer). Without a 3D graphics card it starts, but at one or two frames a second.\n\nWhat is missing: the Forward+ and Mobile renderers, which need Vulkan, C# scripts, game controllers, and exporting a game as a Quin program. Full screen games fill the window instead. The first start takes a little longer than the next ones.\n\nGodot is free software under the MIT licence. Its licences and our changes are in the package, in godot-source.",
+      "category": "Tools",
+      "kind": "app",
+      "changes": "First release.",
+      "author": "Quin OS Team",
+      "file": "packages/godot/godot-4.8.0.qpk.zst",
+      "icon": "packages/godot/icon.png",
+      "sha256": "a7219000f088ea41aa1eed10d3453495f26735f8e91e311b69a2da7363e403f1",
+      "size": 72226435,
+      "installed_size": 169097729,
+      "featured": true,
+      "parts": 3,
+      "compression": "zstd"
     },
     {
       "id": "habits",
