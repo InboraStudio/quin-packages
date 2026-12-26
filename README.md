@@ -73,5 +73,7 @@ pkg install blockball
 | **Quin VPN** (`vpn`) | 1.0.0 | app | Your WireGuard connections on a map, one click to connect. |
 | **WebAssembly Runner** (`wasm`) | 1.0.2 | app | Open a .wasm module, see its imports and exports, run it or call its functions. |
 | **Windows Apps** (`wine`) | 1.2.0 | app | Open Windows programs (.exe) in windows of their own. |
+| **Browser** (`browser`) | 1.0.0 | app | Browse the web, with tabs, split view and an ad blocker. |
+| **Quin Studio** (`quin-studio`) | 1.0.0 | app | Write, build and run programs on Quin OS. |
 
 Packages are built by `packages/build.py` in the Quin OS source tree. Each `.qpk` is a tar archive with a `package.json`; `index.json` lists every package with its SHA-256, which Quin OS checks before installing, and `index.json.sig` is its signature: Quin OS uses the list only if that signature is good.

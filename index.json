@@ -1128,6 +1128,49 @@
       "featured": true,
       "parts": 2,
       "compression": "zstd"
+    },
+    {
+      "id": "browser",
+      "name": "Browser",
+      "version": "1.0.0",
+      "summary": "Browse the web, with tabs, split view and an ad blocker.",
+      "description": "The Quin Browser. Pages are drawn by the Ladybird engine, on the graphics card when there is one.\n\nPut two or three pages side by side in split view and move them along the tab line together. The address bar suggests your open tabs, bookmarks and history as you type, and works out sums. Shields blocks ads and trackers. Tabs you have not used for a while go to sleep to give memory back.\n\nIt needs about 610 MB on the disk. Removing it keeps your bookmarks, history and settings, so they are there if you install it again.\n\nNot every site works yet. Videos in the H.264 format, which some sites use, do not play.",
+      "category": "Apps",
+      "kind": "app",
+      "changes": "The Browser is a package now. New: three pages in split view, tabs of a split view move together, suggestions in the address bar, redesigned settings with search. The first page opens sooner.",
+      "author": "Quin OS Team",
+      "file": "packages/browser/browser-1.0.0.qpk.zst",
+      "icon": "packages/browser/icon.png",
+      "sha256": "ad68b6b266698857c4f45b035bdf727f39f294646de7c23d4c1e3c97d77f8cd1",
+      "size": 187933205,
+      "installed_size": 628514753,
+      "featured": true,
+      "shots": [
+        "packages/browser/shot1.png",
+        "packages/browser/shot2.png"
+      ],
+      "parts": 6,
+      "compression": "zstd"
+    },
+    {
+      "id": "quin-studio",
+      "name": "Quin Studio",
+      "version": "1.0.0",
+      "summary": "Write, build and run programs on Quin OS.",
+      "description": "The code editor made for Quin OS. Start from a template, write C or QID, and press Run: your program is compiled on this computer and opens in its own window. It has a debugger, a profiler, a memory checker, tests, Git, an interface designer and an HTML preview, and it makes packages of your apps.\n\nMore languages come as packages: Rust, Clang, and the Studio extensions.\n\nRemoving it leaves your projects in the Projects folder. The compiler is part of Quin OS and still works in Terminal.",
+      "category": "Tools",
+      "kind": "app",
+      "changes": "Quin Studio is a package now.",
+      "author": "Quin OS Team",
+      "file": "packages/quin-studio/quin-studio-1.0.0.qpk",
+      "icon": "packages/quin-studio/icon.png",
+      "sha256": "4a18567d501695cb5dedd60288bd4441892ae16a2df3a23b382452577444bab3",
+      "size": 4505600,
+      "installed_size": 4289183,
+      "featured": true,
+      "shots": [
+        "packages/quin-studio/shot1.png"
+      ]
     }
   ]
 }
