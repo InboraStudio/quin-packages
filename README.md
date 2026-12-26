@@ -60,6 +60,7 @@ pkg install blockball
 | **NES** (`nes`) | 1.0.1 | app | A NES emulator with free homebrew games. |
 | **Network Monitor** (`netmon`) | 1.0.1 | app | Download and upload speed now, the last minute as a graph, and which apps use the network. |
 | **Notepad++** (`notepadpp`) | 1.0.0 | app | The Windows text and code editor. Needs Windows Apps. |
+| **OBS Studio Native** (`obs-native`) | 33.0.3 | app | Record and stream the screen, windows and sound. Runs without Windows Apps. |
 | **OBS Studio** (`obs`) | 33.0.3 | app | Record and stream the screen, windows and sound. Needs Windows Apps. |
 | **Piano** (`piano`) | 1.0.2 | app | A keyboard to play with the mouse or your computer keys, with five instruments and a recorder. |
 | **PostgreSQL** (`postgresql`) | 18.7.0 | app | The PostgreSQL database server, with psql in the Terminal. |

@@ -891,6 +891,25 @@
       "compression": "zstd"
     },
     {
+      "id": "obs-native",
+      "name": "OBS Studio Native",
+      "version": "33.0.3",
+      "summary": "Record and stream the screen, windows and sound. Runs without Windows Apps.",
+      "description": "OBS Studio 33.0.3, running as a Quin program and not through Wine. Capture the screen or a single window, add text, images and videos, mix the desktop sound with a microphone, then record to MP4 or MKV or stream to a server.\n\nIt needs a 3D graphics card; without one it is too slow to use. The processor does the encoding, with x264. A window can be recorded while others cover it.\n\nWhat is missing: the browser source, scripts, the virtual camera, video capture devices, hardware encoders, listening to a source while recording, and control over WebSocket. Hotkeys only work while OBS is the active window.\n\nOBS Studio is free software under the GNU GPL. Its licences and our changes are in the package, in obs-source.",
+      "category": "Apps",
+      "kind": "app",
+      "changes": "First release.",
+      "author": "Quin OS Team",
+      "file": "packages/obs-native/obs-native-33.0.3.qpk.zst",
+      "icon": "packages/obs-native/icon.png",
+      "sha256": "e1cbe8cecde1d300e15a392e4d00870d0a5fac1762cadb3cb0986656dfd8482a",
+      "size": 27555633,
+      "installed_size": 93648238,
+      "featured": true,
+      "parts": 1,
+      "compression": "zstd"
+    },
+    {
       "id": "obs",
       "name": "OBS Studio",
       "version": "33.0.3",
