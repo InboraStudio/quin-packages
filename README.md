@@ -46,6 +46,7 @@ pkg install blockball
 | **Rust** (`rust`) | 1.99.1 | Studio extension | The Rust language: rustc and cargo in Terminal, and Rust projects in Quin Studio. |
 | **Assistant** (`assistant`) | 2.0.0 | app | Chat with Google's Gemini, using your own free key. |
 | **Blender** (`blender`) | 3.6.23 | app | 3D modeling, animation, Eevee and CPU Cycles. Needs Windows Apps. |
+| **Browser** (`browser`) | 1.0.0 | app | Browse the web, with tabs, split view and an ad blocker. |
 | **Chess** (`chess`) | 1.0.1 | app | Play chess against the computer. |
 | **Clang** (`clang`) | 23.1.8 | terminal | The Clang compiler for C and C++, with the LLD linker. |
 | **Disk Usage** (`diskusage`) | 1.0.1 | app | See what fills your disk, folder by folder, and clear out what you don't need. |
@@ -66,6 +67,7 @@ pkg install blockball
 | **Piano** (`piano`) | 1.0.2 | app | A keyboard to play with the mouse or your computer keys, with five instruments and a recorder. |
 | **PostgreSQL** (`postgresql`) | 18.7.0 | app | The PostgreSQL database server, with psql in the Terminal. |
 | **Puzzles** (`puzzles`) | 1.0.1 | app | Sudoku, Minesweeper, Solitaire and Nonograms in one window, with best times. |
+| **Quin Studio** (`quin-studio`) | 1.0.0 | app | Write, build and run programs on Quin OS. |
 | **Realtek RTL8139 Ethernet Driver** (`rtl8139`) | 1.0.1 | driver | Wired networking for the Realtek RTL8139, the 10/100 Ethernet card of many older PCs. |
 | **Sheets** (`sheets`) | 1.0.2 | app | A spreadsheet with formulas, number formats and CSV files. |
 | **Snake** (`snake`) | 1.0.1 | app | The classic Snake game. |
@@ -73,7 +75,19 @@ pkg install blockball
 | **Quin VPN** (`vpn`) | 1.0.0 | app | Your WireGuard connections on a map, one click to connect. |
 | **WebAssembly Runner** (`wasm`) | 1.0.2 | app | Open a .wasm module, see its imports and exports, run it or call its functions. |
 | **Windows Apps** (`wine`) | 1.2.0 | app | Open Windows programs (.exe) in windows of their own. |
-| **Browser** (`browser`) | 1.0.0 | app | Browse the web, with tabs, split view and an ad blocker. |
-| **Quin Studio** (`quin-studio`) | 1.0.0 | app | Write, build and run programs on Quin OS. |
+| **Nordic Frost Icons** (`icons-nordic`) | 1.0.0 | Icon pack | Cool Arctic slate squircles with crisp Tabler vector glyphs (MIT). |
+| **Catppuccin Mocha Icons** (`icons-catppuccin`) | 1.0.0 | Icon pack | Soft pastel glyphs on warm Mocha dark tiles (MIT Tabler Icons). |
+| **Tokyo Night Icons** (`icons-tokyo-night`) | 1.0.0 | Icon pack | Deep midnight tiles with electric blue, cyan and rose glyphs (MIT). |
+| **Minimal Mono Icons** (`icons-minimal-mono`) | 1.0.0 | Icon pack | Ultra-clean monochrome white glyphs on matte obsidian tiles (MIT). |
+| **Sunset Glass Icons** (`icons-sunset`) | 1.0.0 | Icon pack | Warm coral, amber, and violet gradients with crisp white glyphs (MIT). |
+| **Bibata Modern Classic** (`cursor-bibata-classic`) | 2.0.7 | Cursor theme | Crisp matte black pointer with sharp white outline (GPL-3.0). |
+| **Bibata Modern Ice** (`cursor-bibata-ice`) | 2.0.7 | Cursor theme | Clean frost-white pointer with subtle dark shadow (GPL-3.0). |
+| **Bibata Modern Amber** (`cursor-bibata-amber`) | 2.0.7 | Cursor theme | High-visibility warm amber pointer with crisp edges (GPL-3.0). |
+| **Tokyo Night** (`theme-tokyo-night`) | 1.0.0 | Quinland theme | Cool blue borders on a deep night background. |
+| **Catppuccin Mocha** (`theme-catppuccin-mocha`) | 1.0.0 | Quinland theme | Soft lavender borders and rounder corners. |
+| **Minimal** (`theme-minimal`) | 1.0.0 | Quinland theme | No gaps, no corners, one thin clean border. |
+| **Aurora** (`theme-aurora`) | 1.4.0 | Quinland theme | Full Quinland shell with bar, overview, sidebar, and widgets. |
+| **Sakura** (`theme-sakura`) | 1.0.0 | Quinland theme | Rounded frame shell with edge popout panels and launcher. |
+| **XianShu** (`theme-xianshu`) | 1.0.0 | Quinland theme | Preset-driven Quinland shell with switchable desktop looks. |
 
 Packages are built by `packages/build.py` in the Quin OS source tree. Each `.qpk` is a tar archive with a `package.json`; `index.json` lists every package with its SHA-256, which Quin OS checks before installing, and `index.json.sig` is its signature: Quin OS uses the list only if that signature is good.

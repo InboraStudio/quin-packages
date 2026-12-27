@@ -645,6 +645,29 @@
       "compression": "zstd"
     },
     {
+      "id": "browser",
+      "name": "Browser",
+      "version": "1.0.0",
+      "summary": "Browse the web, with tabs, split view and an ad blocker.",
+      "description": "The Quin Browser. Pages are drawn by the Ladybird engine, on the graphics card when there is one.\n\nPut two or three pages side by side in split view and move them along the tab line together. The address bar suggests your open tabs, bookmarks and history as you type, and works out sums. Shields blocks ads and trackers. Tabs you have not used for a while go to sleep to give memory back.\n\nIt needs about 610 MB on the disk. Removing it keeps your bookmarks, history and settings, so they are there if you install it again.\n\nNot every site works yet. Videos in the H.264 format, which some sites use, do not play.",
+      "category": "Apps",
+      "kind": "app",
+      "changes": "The Browser is a package now. New: three pages in split view, tabs of a split view move together, suggestions in the address bar, redesigned settings with search. The first page opens sooner.",
+      "author": "Quin OS Team",
+      "file": "packages/browser/browser-1.0.0.qpk.zst",
+      "icon": "packages/browser/icon.png",
+      "sha256": "ad68b6b266698857c4f45b035bdf727f39f294646de7c23d4c1e3c97d77f8cd1",
+      "size": 187933205,
+      "installed_size": 628514753,
+      "featured": true,
+      "shots": [
+        "packages/browser/shot1.png",
+        "packages/browser/shot2.png"
+      ],
+      "parts": 6,
+      "compression": "zstd"
+    },
+    {
       "id": "chess",
       "name": "Chess",
       "version": "1.0.1",
@@ -1001,6 +1024,26 @@
       "featured": false
     },
     {
+      "id": "quin-studio",
+      "name": "Quin Studio",
+      "version": "1.0.0",
+      "summary": "Write, build and run programs on Quin OS.",
+      "description": "The code editor made for Quin OS. Start from a template, write C or QID, and press Run: your program is compiled on this computer and opens in its own window. It has a debugger, a profiler, a memory checker, tests, Git, an interface designer and an HTML preview, and it makes packages of your apps.\n\nMore languages come as packages: Rust, Clang, and the Studio extensions.\n\nRemoving it leaves your projects in the Projects folder. The compiler is part of Quin OS and still works in Terminal.",
+      "category": "Tools",
+      "kind": "app",
+      "changes": "Quin Studio is a package now.",
+      "author": "Quin OS Team",
+      "file": "packages/quin-studio/quin-studio-1.0.0.qpk",
+      "icon": "packages/quin-studio/icon.png",
+      "sha256": "4a18567d501695cb5dedd60288bd4441892ae16a2df3a23b382452577444bab3",
+      "size": 4505600,
+      "installed_size": 4289183,
+      "featured": true,
+      "shots": [
+        "packages/quin-studio/shot1.png"
+      ]
+    },
+    {
       "id": "rtl8139",
       "name": "Realtek RTL8139 Ethernet Driver",
       "version": "1.0.1",
@@ -1130,46 +1173,283 @@
       "compression": "zstd"
     },
     {
-      "id": "browser",
-      "name": "Browser",
+      "id": "icons-nordic",
+      "name": "Nordic Frost Icons",
       "version": "1.0.0",
-      "summary": "Browse the web, with tabs, split view and an ad blocker.",
-      "description": "The Quin Browser. Pages are drawn by the Ladybird engine, on the graphics card when there is one.\n\nPut two or three pages side by side in split view and move them along the tab line together. The address bar suggests your open tabs, bookmarks and history as you type, and works out sums. Shields blocks ads and trackers. Tabs you have not used for a while go to sleep to give memory back.\n\nIt needs about 610 MB on the disk. Removing it keeps your bookmarks, history and settings, so they are there if you install it again.\n\nNot every site works yet. Videos in the H.264 format, which some sites use, do not play.",
-      "category": "Apps",
-      "kind": "app",
-      "changes": "The Browser is a package now. New: three pages in split view, tabs of a split view move together, suggestions in the address bar, redesigned settings with search. The first page opens sooner.",
+      "summary": "Cool Arctic slate squircles with crisp Tabler vector glyphs (MIT).",
+      "description": "A calm Nordic-inspired icon pack built from Tabler Icons (MIT license) rendered onto frosted slate-blue squircle badges. Overrides 38+ desktop, folder, and app icons.",
+      "category": "Appearance",
+      "kind": "icons",
+      "changes": "First release (39 icons based on Tabler Icons, MIT).",
       "author": "Quin OS Team",
-      "file": "packages/browser/browser-1.0.0.qpk.zst",
-      "icon": "packages/browser/icon.png",
-      "sha256": "ad68b6b266698857c4f45b035bdf727f39f294646de7c23d4c1e3c97d77f8cd1",
-      "size": 187933205,
-      "installed_size": 628514753,
-      "featured": true,
+      "file": "packages/icons-nordic/icons-nordic-1.0.0.qpk",
+      "icon": "packages/icons-nordic/icon.png",
+      "sha256": "3aaf45172eef906ef1f3b8f1c89f616de4b2a971458d5738952ac3719275dd7b",
+      "size": 665600,
+      "installed_size": 639158,
+      "featured": false,
       "shots": [
-        "packages/browser/shot1.png",
-        "packages/browser/shot2.png"
-      ],
-      "parts": 6,
-      "compression": "zstd"
+        "packages/icons-nordic/shot1.jpg"
+      ]
     },
     {
-      "id": "quin-studio",
-      "name": "Quin Studio",
+      "id": "icons-catppuccin",
+      "name": "Catppuccin Mocha Icons",
       "version": "1.0.0",
-      "summary": "Write, build and run programs on Quin OS.",
-      "description": "The code editor made for Quin OS. Start from a template, write C or QID, and press Run: your program is compiled on this computer and opens in its own window. It has a debugger, a profiler, a memory checker, tests, Git, an interface designer and an HTML preview, and it makes packages of your apps.\n\nMore languages come as packages: Rust, Clang, and the Studio extensions.\n\nRemoving it leaves your projects in the Projects folder. The compiler is part of Quin OS and still works in Terminal.",
-      "category": "Tools",
-      "kind": "app",
-      "changes": "Quin Studio is a package now.",
+      "summary": "Soft pastel glyphs on warm Mocha dark tiles (MIT Tabler Icons).",
+      "description": "Cozy Catppuccin Mocha palette paired with crisp Tabler vector glyphs (MIT license). Designed to harmonize with dark wallpapers and the Catppuccin theme.",
+      "category": "Appearance",
+      "kind": "icons",
+      "changes": "First release (39 icons based on Tabler Icons, MIT).",
       "author": "Quin OS Team",
-      "file": "packages/quin-studio/quin-studio-1.0.0.qpk",
-      "icon": "packages/quin-studio/icon.png",
-      "sha256": "4a18567d501695cb5dedd60288bd4441892ae16a2df3a23b382452577444bab3",
-      "size": 4505600,
-      "installed_size": 4289183,
+      "file": "packages/icons-catppuccin/icons-catppuccin-1.0.0.qpk",
+      "icon": "packages/icons-catppuccin/icon.png",
+      "sha256": "b008a2e4d41bb374aba8a7baf2ab4260fd7a983df9c922fbcd2aa81f45f97e8e",
+      "size": 665600,
+      "installed_size": 639163,
+      "featured": false,
+      "shots": [
+        "packages/icons-catppuccin/shot1.jpg"
+      ]
+    },
+    {
+      "id": "icons-tokyo-night",
+      "name": "Tokyo Night Icons",
+      "version": "1.0.0",
+      "summary": "Deep midnight tiles with electric blue, cyan and rose glyphs (MIT).",
+      "description": "Inspired by Tokyo Night neon palettes using Tabler Icons (MIT license). Sharp strokes and vivid accents stand out cleanly against dark moody wallpapers.",
+      "category": "Appearance",
+      "kind": "icons",
+      "changes": "First release (39 icons based on Tabler Icons, MIT).",
+      "author": "Quin OS Team",
+      "file": "packages/icons-tokyo-night/icons-tokyo-night-1.0.0.qpk",
+      "icon": "packages/icons-tokyo-night/icon.png",
+      "sha256": "e3963f8b2a8301931a5444f9c4372f9920639b945f4f2c0dd0600e1fbb0bd2fd",
+      "size": 665600,
+      "installed_size": 639163,
+      "featured": false,
+      "shots": [
+        "packages/icons-tokyo-night/shot1.jpg"
+      ]
+    },
+    {
+      "id": "icons-minimal-mono",
+      "name": "Minimal Mono Icons",
+      "version": "1.0.0",
+      "summary": "Ultra-clean monochrome white glyphs on matte obsidian tiles (MIT).",
+      "description": "Distraction-free monochrome icon pack built from Tabler Icons (MIT license). High-contrast matte obsidian squircles keep your desktop calm and focused.",
+      "category": "Appearance",
+      "kind": "icons",
+      "changes": "First release (39 icons based on Tabler Icons, MIT).",
+      "author": "Quin OS Team",
+      "file": "packages/icons-minimal-mono/icons-minimal-mono-1.0.0.qpk",
+      "icon": "packages/icons-minimal-mono/icon.png",
+      "sha256": "a0f134752cffe310eceaf536edfb4c2b8232f784742db7bb54ddeee52a36a9bc",
+      "size": 665600,
+      "installed_size": 639164,
+      "featured": false,
+      "shots": [
+        "packages/icons-minimal-mono/shot1.jpg"
+      ]
+    },
+    {
+      "id": "icons-sunset",
+      "name": "Sunset Glass Icons",
+      "version": "1.0.0",
+      "summary": "Warm coral, amber, and violet gradients with crisp white glyphs (MIT).",
+      "description": "Vibrant gradient icon badges built from Tabler Icons (MIT license). Great match for bright, anime, and colorful widescreen wallpapers.",
+      "category": "Appearance",
+      "kind": "icons",
+      "changes": "First release (39 icons based on Tabler Icons, MIT).",
+      "author": "Quin OS Team",
+      "file": "packages/icons-sunset/icons-sunset-1.0.0.qpk",
+      "icon": "packages/icons-sunset/icon.png",
+      "sha256": "2749cda14e9f0b8ec187ebcf811935dbd37115cc79670a60624465d0513954f7",
+      "size": 665600,
+      "installed_size": 639162,
+      "featured": false,
+      "shots": [
+        "packages/icons-sunset/shot1.jpg"
+      ]
+    },
+    {
+      "id": "cursor-bibata-classic",
+      "name": "Bibata Modern Classic",
+      "version": "2.0.7",
+      "summary": "Crisp matte black pointer with sharp white outline (GPL-3.0).",
+      "description": "The popular open-source Bibata Modern Classic cursor theme by Abdulkaiz Khatri (GPL-3.0), converted from official v2.0.7 Xcursor releases to native Quin OS multi-size .qcb.",
+      "category": "Appearance",
+      "kind": "cursor",
+      "changes": "Converted from Bibata v2.0.7 (17 cursor shapes, 32/48/64 px).",
+      "author": "Quin OS Team",
+      "file": "packages/cursor-bibata-classic/cursor-bibata-classic-2.0.7.qpk",
+      "icon": "packages/cursor-bibata-classic/icon.png",
+      "sha256": "19308c51b1cd97d5bdfb1a8f4f32b3075b232542954cee08c531675cf4907749",
+      "size": 573440,
+      "installed_size": 565761,
+      "featured": false,
+      "shots": [
+        "packages/cursor-bibata-classic/shot1.jpg"
+      ]
+    },
+    {
+      "id": "cursor-bibata-ice",
+      "name": "Bibata Modern Ice",
+      "version": "2.0.7",
+      "summary": "Clean frost-white pointer with subtle dark shadow (GPL-3.0).",
+      "description": "The popular open-source Bibata Modern Ice cursor theme by Abdulkaiz Khatri (GPL-3.0), converted from official v2.0.7 Xcursor releases to native Quin OS multi-size .qcb.",
+      "category": "Appearance",
+      "kind": "cursor",
+      "changes": "Converted from Bibata v2.0.7 (17 cursor shapes, 32/48/64 px).",
+      "author": "Quin OS Team",
+      "file": "packages/cursor-bibata-ice/cursor-bibata-ice-2.0.7.qpk",
+      "icon": "packages/cursor-bibata-ice/icon.png",
+      "sha256": "c15a6666d155ffbb42881af3f6a7bec17340bbd27547120330f9349c40fa95a9",
+      "size": 542720,
+      "installed_size": 528984,
+      "featured": false,
+      "shots": [
+        "packages/cursor-bibata-ice/shot1.jpg"
+      ]
+    },
+    {
+      "id": "cursor-bibata-amber",
+      "name": "Bibata Modern Amber",
+      "version": "2.0.7",
+      "summary": "High-visibility warm amber pointer with crisp edges (GPL-3.0).",
+      "description": "The popular open-source Bibata Modern Amber cursor theme by Abdulkaiz Khatri (GPL-3.0), converted from official v2.0.7 Xcursor releases to native Quin OS multi-size .qcb.",
+      "category": "Appearance",
+      "kind": "cursor",
+      "changes": "Converted from Bibata v2.0.7 (17 cursor shapes, 32/48/64 px).",
+      "author": "Quin OS Team",
+      "file": "packages/cursor-bibata-amber/cursor-bibata-amber-2.0.7.qpk",
+      "icon": "packages/cursor-bibata-amber/icon.png",
+      "sha256": "be041f0cf8cc3a59edb321c64c24f29e5162522908c4f11294f5a031f8010f82",
+      "size": 624640,
+      "installed_size": 613867,
+      "featured": false,
+      "shots": [
+        "packages/cursor-bibata-amber/shot1.jpg"
+      ]
+    },
+    {
+      "id": "theme-tokyo-night",
+      "name": "Tokyo Night",
+      "version": "1.0.0",
+      "summary": "Cool blue borders on a deep night background.",
+      "description": "Cool blue borders on a deep night background.\n\nQuinland shell theme installed to ~/.config/quinland/themes/theme-tokyo-night/. Apply it directly from Package Manager or `theme use theme-tokyo-night`.",
+      "category": "Appearance",
+      "kind": "shell",
+      "changes": "First release in the Package Manager Appearance Hub.",
+      "author": "Quin OS Team",
+      "file": "packages/theme-tokyo-night/theme-tokyo-night-1.0.0.qpk",
+      "icon": "packages/theme-tokyo-night/icon.png",
+      "sha256": "b6da96aeec5d9b32965a75e63daab8456d9b6052ff4ba70014ffc95bd849e2dd",
+      "size": 20480,
+      "installed_size": 16955,
       "featured": true,
       "shots": [
-        "packages/quin-studio/shot1.png"
+        "packages/theme-tokyo-night/shot1.jpg"
+      ]
+    },
+    {
+      "id": "theme-catppuccin-mocha",
+      "name": "Catppuccin Mocha",
+      "version": "1.0.0",
+      "summary": "Soft lavender borders and rounder corners.",
+      "description": "Soft lavender borders and rounder corners.\n\nQuinland shell theme installed to ~/.config/quinland/themes/theme-catppuccin-mocha/. Apply it directly from Package Manager or `theme use theme-catppuccin-mocha`.",
+      "category": "Appearance",
+      "kind": "shell",
+      "changes": "First release in the Package Manager Appearance Hub.",
+      "author": "Quin OS Team",
+      "file": "packages/theme-catppuccin-mocha/theme-catppuccin-mocha-1.0.0.qpk",
+      "icon": "packages/theme-catppuccin-mocha/icon.png",
+      "sha256": "dcda84ca6ed351cf974d063935301c6de960061bd4f01827bac840f40104ca74",
+      "size": 20480,
+      "installed_size": 16965,
+      "featured": true,
+      "shots": [
+        "packages/theme-catppuccin-mocha/shot1.jpg"
+      ]
+    },
+    {
+      "id": "theme-minimal",
+      "name": "Minimal",
+      "version": "1.0.0",
+      "summary": "No gaps, no corners, one thin clean border.",
+      "description": "No gaps, no corners, one thin clean border.\n\nQuinland shell theme installed to ~/.config/quinland/themes/theme-minimal/. Apply it directly from Package Manager or `theme use theme-minimal`.",
+      "category": "Appearance",
+      "kind": "shell",
+      "changes": "First release in the Package Manager Appearance Hub.",
+      "author": "Quin OS Team",
+      "file": "packages/theme-minimal/theme-minimal-1.0.0.qpk",
+      "icon": "packages/theme-minimal/icon.png",
+      "sha256": "3f292117489c574129e2f28aad412aa264e87e040347e2728a4f40c73a2fb1cd",
+      "size": 20480,
+      "installed_size": 16932,
+      "featured": true,
+      "shots": [
+        "packages/theme-minimal/shot1.jpg"
+      ]
+    },
+    {
+      "id": "theme-aurora",
+      "name": "Aurora",
+      "version": "1.4.0",
+      "summary": "Full Quinland shell with bar, overview, sidebar, and widgets.",
+      "description": "Full Quinland shell with bar, overview, sidebar, and widgets.\n\nQuinland shell theme installed to ~/.config/quinland/themes/theme-aurora/. Apply it directly from Package Manager or `theme use theme-aurora`.",
+      "category": "Appearance",
+      "kind": "shell",
+      "changes": "First release in the Package Manager Appearance Hub.",
+      "author": "Quin OS Team",
+      "file": "packages/theme-aurora/theme-aurora-1.4.0.qpk",
+      "icon": "packages/theme-aurora/icon.png",
+      "sha256": "42bb275f5c766c768d0d725b06c75148deab554207c252e52ed0db8a1880b826",
+      "size": 583680,
+      "installed_size": 566442,
+      "featured": true,
+      "shots": [
+        "packages/theme-aurora/shot1.jpg"
+      ]
+    },
+    {
+      "id": "theme-sakura",
+      "name": "Sakura",
+      "version": "1.0.0",
+      "summary": "Rounded frame shell with edge popout panels and launcher.",
+      "description": "Rounded frame shell with edge popout panels and launcher.\n\nQuinland shell theme installed to ~/.config/quinland/themes/theme-sakura/. Apply it directly from Package Manager or `theme use theme-sakura`.",
+      "category": "Appearance",
+      "kind": "shell",
+      "changes": "First release in the Package Manager Appearance Hub.",
+      "author": "Quin OS Team",
+      "file": "packages/theme-sakura/theme-sakura-1.0.0.qpk",
+      "icon": "packages/theme-sakura/icon.png",
+      "sha256": "80abc8a5746514511e016f9d49c8b23b0aeb74e1656b5a5d1ddc984c48616644",
+      "size": 542720,
+      "installed_size": 524219,
+      "featured": true,
+      "shots": [
+        "packages/theme-sakura/shot1.jpg"
+      ]
+    },
+    {
+      "id": "theme-xianshu",
+      "name": "XianShu",
+      "version": "1.0.0",
+      "summary": "Preset-driven Quinland shell with switchable desktop looks.",
+      "description": "Preset-driven Quinland shell with switchable desktop looks.\n\nQuinland shell theme installed to ~/.config/quinland/themes/theme-xianshu/. Apply it directly from Package Manager or `theme use theme-xianshu`.",
+      "category": "Appearance",
+      "kind": "shell",
+      "changes": "First release in the Package Manager Appearance Hub.",
+      "author": "Quin OS Team",
+      "file": "packages/theme-xianshu/theme-xianshu-1.0.0.qpk",
+      "icon": "packages/theme-xianshu/icon.png",
+      "sha256": "682e6567ec0cf3da46636a7284a94e0b1fb01a6629f96d223578e37883770ccb",
+      "size": 727040,
+      "installed_size": 706533,
+      "featured": false,
+      "shots": [
+        "packages/theme-xianshu/shot1.jpg"
       ]
     }
   ]
