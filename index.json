@@ -18,7 +18,8 @@
       "sha256": "d74cdd753cd8fa2feebf9f859c711fdc4b56beede9bd3094c15b711035a9d77f",
       "size": 215040,
       "installed_size": 206218,
-      "featured": true
+      "featured": true,
+      "added": "2026-10-10 06:07"
     },
     {
       "id": "blockdrop",
@@ -35,7 +36,8 @@
       "sha256": "cfd03d9e07f1b2478a8e62168a0c7272c67c48ab7eb10d15c752e0db0e7cc394",
       "size": 215040,
       "installed_size": 206222,
-      "featured": true
+      "featured": true,
+      "added": "2026-10-10 06:07"
     },
     {
       "id": "scicalc",
@@ -52,7 +54,8 @@
       "sha256": "dff95cd11a769d27b41166a46906a8ab75290a705143347328f923f488a554b1",
       "size": 245760,
       "installed_size": 233737,
-      "featured": false
+      "featured": false,
+      "added": "2026-10-10 06:07"
     },
     {
       "id": "vulkan-cube",
@@ -69,7 +72,8 @@
       "sha256": "6902455f3146ee18778709e730cb0d5e948f3d0cd888add131d08613bdeb9063",
       "size": 204800,
       "installed_size": 198429,
-      "featured": false
+      "featured": false,
+      "added": "2026-10-10 06:07"
     },
     {
       "id": "hello-terminal",
@@ -86,7 +90,8 @@
       "sha256": "aacd2d9cabd52e2f0a64ea4b4684a8ac46dda9e2241e1bdb884f3b23ba92c81e",
       "size": 81920,
       "installed_size": 73843,
-      "featured": false
+      "featured": false,
+      "added": "2026-10-10 06:07"
     },
     {
       "id": "cowsay",
@@ -103,7 +108,8 @@
       "sha256": "2728493d90e49274a79ea33c7185e60528fcd940f4345a4ee24bd60f0b46ba6c",
       "size": 61440,
       "installed_size": 53304,
-      "featured": false
+      "featured": false,
+      "added": "2026-10-10 06:07"
     },
     {
       "id": "fortune",
@@ -120,7 +126,8 @@
       "sha256": "b399657e7df20a61fd000922146039a100e9c2d47cab5b4fffdb2ba502fbcb45",
       "size": 61440,
       "installed_size": 51808,
-      "featured": false
+      "featured": false,
+      "added": "2026-10-10 06:07"
     },
     {
       "id": "weather",
@@ -137,7 +144,8 @@
       "sha256": "572d667c38e12400276a6a18993f67332c65ef70cb0463d58bb32412f0d2dc4a",
       "size": 102400,
       "installed_size": 93881,
-      "featured": true
+      "featured": true,
+      "added": "2026-10-11 01:48"
     },
     {
       "id": "todo",
@@ -154,7 +162,8 @@
       "sha256": "bad110c63fef795c1c1aeb1ac9f867c21eba96ba2df23ec1123125d2708e002c",
       "size": 81920,
       "installed_size": 72208,
-      "featured": false
+      "featured": false,
+      "added": "2026-10-11 01:48"
     },
     {
       "id": "pomo",
@@ -171,7 +180,8 @@
       "sha256": "4dbe04b2aefd94a6690242e8b91caaa342f4e757775c451d5f79e682bc423aa0",
       "size": 143360,
       "installed_size": 139390,
-      "featured": false
+      "featured": false,
+      "added": "2026-10-11 01:48"
     },
     {
       "id": "2048",
@@ -188,7 +198,8 @@
       "sha256": "70eb18ea69ed1130e4f3350d804eb90b2f5cbc7b0f16926fa3a5a81eea0d81e2",
       "size": 102400,
       "installed_size": 91719,
-      "featured": false
+      "featured": false,
+      "added": "2026-10-11 01:48"
     },
     {
       "id": "matrix",
@@ -205,7 +216,8 @@
       "sha256": "bdf4cd438e96476f4f0cd80da0d1038b1b784d9074a774a17a81e5e5754e35a4",
       "size": 71680,
       "installed_size": 64105,
-      "featured": false
+      "featured": false,
+      "added": "2026-10-11 01:48"
     },
     {
       "id": "hexview",
@@ -222,7 +234,8 @@
       "sha256": "11eb76dace8669f9c16dd6661cb11ed88dc334c2bf0dd848b03732013f74dec2",
       "size": 92160,
       "installed_size": 87448,
-      "featured": true
+      "featured": true,
+      "added": "2026-10-13 17:50"
     },
     {
       "id": "musicviz",
@@ -239,7 +252,8 @@
       "sha256": "eae3f4988f9957f8068978c5033decca33c0fefe5e456e02c61ebceccadc9490",
       "size": 71680,
       "installed_size": 68227,
-      "featured": true
+      "featured": true,
+      "added": "2026-10-17 06:01"
     },
     {
       "id": "quincraft-gpu",
@@ -256,7 +270,8 @@
       "sha256": "909251b0cb3d4cbaf28a78718e14806297dd672047543eaa0b8aec909f991e2a",
       "size": 13363200,
       "installed_size": 13356602,
-      "featured": false
+      "featured": false,
+      "added": "2026-10-25 22:34"
     },
     {
       "id": "quincraft",
@@ -273,7 +288,8 @@
       "sha256": "4191331c2076935e096d3ccb96ed64040dd05df5ca7e63f8a7b65c8857f4a620",
       "size": 491520,
       "installed_size": 487238,
-      "featured": true
+      "featured": true,
+      "added": "2026-10-17 07:29"
     },
     {
       "id": "quinshift",
@@ -290,7 +306,8 @@
       "sha256": "2aec563bfe9122b5008899f2c758440c911b2a6d0c05d83778fc543dd1167fe2",
       "size": 1628160,
       "installed_size": 1589362,
-      "featured": true
+      "featured": true,
+      "added": "2026-10-19 12:36"
     },
     {
       "id": "voice-recorder",
@@ -307,7 +324,8 @@
       "sha256": "35611136b3ca20e90a374333c654d0d6a7fa8de26f5d39fcba364e9e85747a8b",
       "size": 409600,
       "installed_size": 393783,
-      "featured": true
+      "featured": true,
+      "added": "2026-10-17 15:20"
     },
     {
       "id": "archiver",
@@ -324,7 +342,8 @@
       "sha256": "6455c97fbf71da562b3a98c3af6d9d6a1c2d7f2ad73cc50406db6cdd7023a553",
       "size": 2048000,
       "installed_size": 2044018,
-      "featured": true
+      "featured": true,
+      "added": "2026-10-25 22:34"
     },
     {
       "id": "notes",
@@ -341,7 +360,8 @@
       "sha256": "c1e001ac4c6940a72c99c3ce6a8822ab76a4cc192ee8b091550d02ed0f19b3d9",
       "size": 296960,
       "installed_size": 289904,
-      "featured": true
+      "featured": true,
+      "added": "2026-10-25 22:34"
     },
     {
       "id": "calendar",
@@ -358,7 +378,8 @@
       "sha256": "7ca77de13eea5636b7586d2a7722882e3132cd0f2189abe29930e5250849a756",
       "size": 337920,
       "installed_size": 325606,
-      "featured": true
+      "featured": true,
+      "added": "2026-10-25 22:34"
     },
     {
       "id": "passwords",
@@ -375,7 +396,8 @@
       "sha256": "e1bda211dfd0b103962bce3efaabbf6c8c2eb048d1cdbaa7bcc4c38ecc4b88ac",
       "size": 737280,
       "installed_size": 732972,
-      "featured": true
+      "featured": true,
+      "added": "2026-10-25 22:34"
     },
     {
       "id": "rss-reader",
@@ -392,7 +414,8 @@
       "sha256": "b6cbdc7af64eccb4a5f076592755f5f9b1ccacfdc6c196468f907ad62938dbd5",
       "size": 296960,
       "installed_size": 284136,
-      "featured": true
+      "featured": true,
+      "added": "2026-10-25 22:34"
     },
     {
       "id": "maps",
@@ -409,7 +432,8 @@
       "sha256": "0c3d3908286dbafd0f44288e39d1463419372c73a017b7e1f16db92a62bd49e2",
       "size": 1136640,
       "installed_size": 1123378,
-      "featured": true
+      "featured": true,
+      "added": "2026-10-25 22:34"
     },
     {
       "id": "quincord",
@@ -426,7 +450,8 @@
       "sha256": "226b2b5b7620d1f2467496c7b13e0d4c086bd912e8586881d4190986bb03f81b",
       "size": 7311360,
       "installed_size": 7300014,
-      "featured": true
+      "featured": true,
+      "added": "2026-12-12 03:09"
     },
     {
       "id": "quinlink",
@@ -443,7 +468,8 @@
       "sha256": "6166a03307fd980bc9bea0ced6b9bcc0fde4b81df11f99e376c5d4e9bfc24469",
       "size": 6512640,
       "installed_size": 6499861,
-      "featured": true
+      "featured": true,
+      "added": "2026-12-15 10:35"
     },
     {
       "id": "media-demos",
@@ -460,7 +486,8 @@
       "sha256": "9df96c3a82c7d322457d18539b864a9cbc24772fa373ff87b576c44cf85adb0c",
       "size": 2099200,
       "installed_size": 2083696,
-      "featured": false
+      "featured": false,
+      "added": "2026-10-25 23:13"
     },
     {
       "id": "graphics-demos",
@@ -477,7 +504,8 @@
       "sha256": "620b12a49c693acacbe7b1c089e8d5d441ed4968e3701974949bee266199671e",
       "size": 12707840,
       "installed_size": 12701157,
-      "featured": false
+      "featured": false,
+      "added": "2026-10-25 23:13"
     },
     {
       "id": "pdf-viewer",
@@ -494,7 +522,8 @@
       "sha256": "1182ed4f679c98418d7f921c6553e21f7d1b8aa375d1009fa1b58b10fad63876",
       "size": 13619200,
       "installed_size": 13613558,
-      "featured": true
+      "featured": true,
+      "added": "2026-10-25 23:13"
     },
     {
       "id": "hda-audio",
@@ -514,7 +543,8 @@
       "sha256": "033deba70959fcfaeebfa155c7ae7e2c71db0ed1a748f1e2144ad0d37600b427",
       "size": 51200,
       "installed_size": 45172,
-      "featured": false
+      "featured": false,
+      "added": "2026-10-10 14:35"
     },
     {
       "id": "lang-lua",
@@ -531,7 +561,8 @@
       "sha256": "f860f1291eb713207e74a076169cdc4184d6ea2216a97a7d751daf5f19b13d38",
       "size": 30720,
       "installed_size": 18954,
-      "featured": false
+      "featured": false,
+      "added": "2026-10-17 11:53"
     },
     {
       "id": "lang-python",
@@ -548,7 +579,8 @@
       "sha256": "13d28291f2dd0d02b85e6de732ba8c1e6906d22d2175f90ca68e3dc263220bee",
       "size": 30720,
       "installed_size": 18139,
-      "featured": false
+      "featured": false,
+      "added": "2026-10-17 11:53"
     },
     {
       "id": "lang-web",
@@ -565,7 +597,8 @@
       "sha256": "f5c6950b2db7120fba79eac578520bf4d3680cb03a42264e39780621f64796da",
       "size": 30720,
       "installed_size": 19171,
-      "featured": false
+      "featured": false,
+      "added": "2026-10-17 11:53"
     },
     {
       "id": "lang-config",
@@ -582,7 +615,8 @@
       "sha256": "917bba0c729a4a4be521a22b176f1e5d1fdebb04bd7b7e4f0fe1b16bdce53012",
       "size": 30720,
       "installed_size": 20470,
-      "featured": false
+      "featured": false,
+      "added": "2026-10-17 11:53"
     },
     {
       "id": "rust",
@@ -601,7 +635,8 @@
       "installed_size": 607412679,
       "featured": true,
       "parts": 5,
-      "compression": "zstd"
+      "compression": "zstd",
+      "added": "2026-12-11 15:10"
     },
     {
       "id": "assistant",
@@ -623,7 +658,8 @@
         "packages/assistant/shot1.png",
         "packages/assistant/shot2.png",
         "packages/assistant/shot3.png"
-      ]
+      ],
+      "added": "2026-12-23 10:02"
     },
     {
       "id": "blender",
@@ -642,7 +678,8 @@
       "installed_size": 690826587,
       "featured": true,
       "parts": 7,
-      "compression": "zstd"
+      "compression": "zstd",
+      "added": "2026-12-24 23:30"
     },
     {
       "id": "browser",
@@ -665,7 +702,8 @@
         "packages/browser/shot2.png"
       ],
       "parts": 6,
-      "compression": "zstd"
+      "compression": "zstd",
+      "added": "2026-12-27 04:07"
     },
     {
       "id": "chess",
@@ -682,7 +720,8 @@
       "sha256": "f86255cb240be2e4549c611168548b8f1afea86898d4a4777dfc6fdfc498467e",
       "size": 215040,
       "installed_size": 202028,
-      "featured": false
+      "featured": false,
+      "added": "2026-12-11 15:10"
     },
     {
       "id": "clang",
@@ -701,7 +740,8 @@
       "installed_size": 127327810,
       "featured": true,
       "parts": 1,
-      "compression": "zstd"
+      "compression": "zstd",
+      "added": "2026-12-27 01:30"
     },
     {
       "id": "diskusage",
@@ -718,7 +758,8 @@
       "sha256": "2954a3d6e31432f8a46bbfb8ad555777215768cf0fc499d8f9fda36f18d6bf3b",
       "size": 440320,
       "installed_size": 427854,
-      "featured": false
+      "featured": false,
+      "added": "2026-12-03 14:09"
     },
     {
       "id": "doom",
@@ -735,7 +776,8 @@
       "sha256": "6d3b54b57d229f508d3918bfae0089be1aef07736f43091501baeedae1972121",
       "size": 4771840,
       "installed_size": 4760092,
-      "featured": false
+      "featured": false,
+      "added": "2026-12-11 15:10"
     },
     {
       "id": "flashcards",
@@ -752,7 +794,8 @@
       "sha256": "4b2fed2e13eb2c24568612302bd01f0f02693e1a32d2763a926bfce73d6b2c07",
       "size": 399360,
       "installed_size": 384986,
-      "featured": false
+      "featured": false,
+      "added": "2026-12-03 14:09"
     },
     {
       "id": "gameboy",
@@ -769,7 +812,8 @@
       "sha256": "83c5aad2bef7ea3aa417b505c225cd0139ac68330b6aeb24fc8c5a2ff2b56b1c",
       "size": 450560,
       "installed_size": 436406,
-      "featured": false
+      "featured": false,
+      "added": "2026-12-11 15:10"
     },
     {
       "id": "godot",
@@ -788,7 +832,8 @@
       "installed_size": 169097729,
       "featured": true,
       "parts": 3,
-      "compression": "zstd"
+      "compression": "zstd",
+      "added": "2026-12-26 10:49"
     },
     {
       "id": "habits",
@@ -805,7 +850,8 @@
       "sha256": "76e4e1b8384d8fb05af4fc0c0872035e8470d4efce53fe131ba622da824d09d9",
       "size": 317440,
       "installed_size": 310397,
-      "featured": false
+      "featured": false,
+      "added": "2026-12-03 14:09"
     },
     {
       "id": "inspector",
@@ -822,7 +868,8 @@
       "sha256": "f36841755ebeb27d705af67e6fa26360830762b86c2ca70973425ffc64ecc818",
       "size": 532480,
       "installed_size": 522344,
-      "featured": false
+      "featured": false,
+      "added": "2026-12-03 14:09"
     },
     {
       "id": "kdenlive",
@@ -841,7 +888,8 @@
       "installed_size": 642837787,
       "featured": true,
       "parts": 6,
-      "compression": "zstd"
+      "compression": "zstd",
+      "added": "2026-12-27 01:45"
     },
     {
       "id": "llama-cpp",
@@ -860,7 +908,8 @@
       "installed_size": 43757214,
       "featured": true,
       "parts": 1,
-      "compression": "zstd"
+      "compression": "zstd",
+      "added": "2026-12-27 01:09"
     },
     {
       "id": "lua-games",
@@ -877,7 +926,8 @@
       "sha256": "8bc7490312a8350c2c4c383bbd1d5cd7f8e8228b08bb17ec1d6a2d6d1b30984c",
       "size": 122880,
       "installed_size": 93007,
-      "featured": false
+      "featured": false,
+      "added": "2026-12-03 14:09"
     },
     {
       "id": "nes",
@@ -894,7 +944,8 @@
       "sha256": "4b300ba36ca49e50640cf119412a122f895c8f4d79d7809869b7f602237e9eeb",
       "size": 583680,
       "installed_size": 566199,
-      "featured": false
+      "featured": false,
+      "added": "2026-12-11 15:10"
     },
     {
       "id": "netmon",
@@ -911,7 +962,8 @@
       "sha256": "939b01bb9b5a4e5857cb50d1ec40c12e22eeef540e0f7eea3c37e133cf678666",
       "size": 286720,
       "installed_size": 281859,
-      "featured": false
+      "featured": false,
+      "added": "2026-12-03 14:09"
     },
     {
       "id": "notepadpp",
@@ -930,7 +982,8 @@
       "installed_size": 26232969,
       "featured": true,
       "parts": 1,
-      "compression": "zstd"
+      "compression": "zstd",
+      "added": "2026-12-23 02:35"
     },
     {
       "id": "obs-native",
@@ -949,7 +1002,8 @@
       "installed_size": 93648238,
       "featured": true,
       "parts": 1,
-      "compression": "zstd"
+      "compression": "zstd",
+      "added": "2026-12-27 01:32"
     },
     {
       "id": "obs",
@@ -968,7 +1022,8 @@
       "installed_size": 120608426,
       "featured": true,
       "parts": 2,
-      "compression": "zstd"
+      "compression": "zstd",
+      "added": "2026-12-24 23:30"
     },
     {
       "id": "piano",
@@ -985,7 +1040,8 @@
       "sha256": "cf0b1dd53360ad0bbd84813e23d08bf427f6768874eab4f463e55028ab50b4fc",
       "size": 348160,
       "installed_size": 338596,
-      "featured": false
+      "featured": false,
+      "added": "2026-12-03 14:09"
     },
     {
       "id": "postgresql",
@@ -1004,7 +1060,8 @@
       "installed_size": 22509890,
       "featured": true,
       "parts": 1,
-      "compression": "zstd"
+      "compression": "zstd",
+      "added": "2026-12-26 21:26"
     },
     {
       "id": "puzzles",
@@ -1021,7 +1078,8 @@
       "sha256": "39ae3ffef85893aa7ed46b43ce428bd77c328fbec81f723e66c0ddff1b47b49f",
       "size": 604160,
       "installed_size": 590569,
-      "featured": false
+      "featured": false,
+      "added": "2026-12-03 14:09"
     },
     {
       "id": "quin-studio",
@@ -1041,7 +1099,8 @@
       "featured": true,
       "shots": [
         "packages/quin-studio/shot1.png"
-      ]
+      ],
+      "added": "2026-12-27 04:07"
     },
     {
       "id": "rtl8139",
@@ -1061,7 +1120,8 @@
       "sha256": "89f93edf0b3a285ff8c4a7803bd61c3277610941e8bf239a57aef1b6309da74d",
       "size": 40960,
       "installed_size": 28293,
-      "featured": false
+      "featured": false,
+      "added": "2026-12-03 14:09"
     },
     {
       "id": "sheets",
@@ -1078,7 +1138,8 @@
       "sha256": "2a47d665793ba61b9eb1590c9e75e2b6f7562f9f6226d868ba30c679bddd3fcc",
       "size": 532480,
       "installed_size": 521039,
-      "featured": false
+      "featured": false,
+      "added": "2026-12-03 14:09"
     },
     {
       "id": "snake",
@@ -1095,7 +1156,8 @@
       "sha256": "924e62e732ddb51116357b7b1ef65b3138191ae433a781229c3411206c756826",
       "size": 184320,
       "installed_size": 175146,
-      "featured": false
+      "featured": false,
+      "added": "2026-12-11 15:10"
     },
     {
       "id": "typing",
@@ -1112,7 +1174,8 @@
       "sha256": "75b627b04c3a8484dc17c385a2229aa326963131503d942efbff6a8d8adef13e",
       "size": 307200,
       "installed_size": 297403,
-      "featured": false
+      "featured": false,
+      "added": "2026-12-03 14:09"
     },
     {
       "id": "vpn",
@@ -1134,7 +1197,8 @@
         "packages/vpn/shot1.png",
         "packages/vpn/shot2.png",
         "packages/vpn/shot3.png"
-      ]
+      ],
+      "added": "2026-12-20 21:40"
     },
     {
       "id": "wasm",
@@ -1151,7 +1215,8 @@
       "sha256": "33eec0c455a50a81eb6cacd2de0c31fbba28ae07277ebc5818b6c3194105d901",
       "size": 634880,
       "installed_size": 626789,
-      "featured": false
+      "featured": false,
+      "added": "2026-12-03 14:09"
     },
     {
       "id": "wine",
@@ -1170,147 +1235,8 @@
       "installed_size": 238349959,
       "featured": true,
       "parts": 2,
-      "compression": "zstd"
-    },
-    {
-      "id": "icons-nordic",
-      "name": "Nordic Frost Icons",
-      "version": "1.0.0",
-      "summary": "Cool Arctic slate squircles with crisp Tabler vector glyphs (MIT).",
-      "description": "A calm Nordic-inspired icon pack built from Tabler Icons (MIT license) rendered onto frosted slate-blue squircle badges. Overrides 38+ desktop, folder, and app icons.",
-      "category": "Appearance",
-      "kind": "icons",
-      "changes": "First release (39 icons based on Tabler Icons, MIT).",
-      "author": "Quin OS Team",
-      "file": "packages/icons-nordic/icons-nordic-1.0.0.qpk",
-      "icon": "packages/icons-nordic/icon.png",
-      "sha256": "3aaf45172eef906ef1f3b8f1c89f616de4b2a971458d5738952ac3719275dd7b",
-      "size": 665600,
-      "installed_size": 639158,
-      "featured": false,
-      "shots": [
-        "packages/icons-nordic/shot1.jpg"
-      ]
-    },
-    {
-      "id": "icons-catppuccin",
-      "name": "Catppuccin Mocha Icons",
-      "version": "1.0.0",
-      "summary": "Soft pastel glyphs on warm Mocha dark tiles (MIT Tabler Icons).",
-      "description": "Cozy Catppuccin Mocha palette paired with crisp Tabler vector glyphs (MIT license). Designed to harmonize with dark wallpapers and the Catppuccin theme.",
-      "category": "Appearance",
-      "kind": "icons",
-      "changes": "First release (39 icons based on Tabler Icons, MIT).",
-      "author": "Quin OS Team",
-      "file": "packages/icons-catppuccin/icons-catppuccin-1.0.0.qpk",
-      "icon": "packages/icons-catppuccin/icon.png",
-      "sha256": "b008a2e4d41bb374aba8a7baf2ab4260fd7a983df9c922fbcd2aa81f45f97e8e",
-      "size": 665600,
-      "installed_size": 639163,
-      "featured": false,
-      "shots": [
-        "packages/icons-catppuccin/shot1.jpg"
-      ]
-    },
-    {
-      "id": "icons-tokyo-night",
-      "name": "Tokyo Night Icons",
-      "version": "1.0.0",
-      "summary": "Deep midnight tiles with electric blue, cyan and rose glyphs (MIT).",
-      "description": "Inspired by Tokyo Night neon palettes using Tabler Icons (MIT license). Sharp strokes and vivid accents stand out cleanly against dark moody wallpapers.",
-      "category": "Appearance",
-      "kind": "icons",
-      "changes": "First release (39 icons based on Tabler Icons, MIT).",
-      "author": "Quin OS Team",
-      "file": "packages/icons-tokyo-night/icons-tokyo-night-1.0.0.qpk",
-      "icon": "packages/icons-tokyo-night/icon.png",
-      "sha256": "e3963f8b2a8301931a5444f9c4372f9920639b945f4f2c0dd0600e1fbb0bd2fd",
-      "size": 665600,
-      "installed_size": 639163,
-      "featured": false,
-      "shots": [
-        "packages/icons-tokyo-night/shot1.jpg"
-      ]
-    },
-    {
-      "id": "icons-minimal-mono",
-      "name": "Minimal Mono Icons",
-      "version": "1.0.0",
-      "summary": "Ultra-clean monochrome white glyphs on matte obsidian tiles (MIT).",
-      "description": "Distraction-free monochrome icon pack built from Tabler Icons (MIT license). High-contrast matte obsidian squircles keep your desktop calm and focused.",
-      "category": "Appearance",
-      "kind": "icons",
-      "changes": "First release (39 icons based on Tabler Icons, MIT).",
-      "author": "Quin OS Team",
-      "file": "packages/icons-minimal-mono/icons-minimal-mono-1.0.0.qpk",
-      "icon": "packages/icons-minimal-mono/icon.png",
-      "sha256": "a0f134752cffe310eceaf536edfb4c2b8232f784742db7bb54ddeee52a36a9bc",
-      "size": 665600,
-      "installed_size": 639164,
-      "featured": false,
-      "shots": [
-        "packages/icons-minimal-mono/shot1.jpg"
-      ]
-    },
-    {
-      "id": "icons-sunset",
-      "name": "Sunset Glass Icons",
-      "version": "1.0.0",
-      "summary": "Warm coral, amber, and violet gradients with crisp white glyphs (MIT).",
-      "description": "Vibrant gradient icon badges built from Tabler Icons (MIT license). Great match for bright, anime, and colorful widescreen wallpapers.",
-      "category": "Appearance",
-      "kind": "icons",
-      "changes": "First release (39 icons based on Tabler Icons, MIT).",
-      "author": "Quin OS Team",
-      "file": "packages/icons-sunset/icons-sunset-1.0.0.qpk",
-      "icon": "packages/icons-sunset/icon.png",
-      "sha256": "2749cda14e9f0b8ec187ebcf811935dbd37115cc79670a60624465d0513954f7",
-      "size": 665600,
-      "installed_size": 639162,
-      "featured": false,
-      "shots": [
-        "packages/icons-sunset/shot1.jpg"
-      ]
-    },
-    {
-      "id": "icons-glassy-vivid",
-      "name": "Vivid Glassy",
-      "version": "1.0.0",
-      "summary": "Folders made of layered, see-through glass.",
-      "description": "Folders made of layered, see-through glass.\n\nChanges the folders and the File Manager. Other apps keep their icons.\n\nMade by L4ki. GPL-3.0 licence, github.com/L4ki. Converted for Quin from the pack on vsthemes.org. All rights stay with their owners.",
-      "category": "Appearance",
-      "kind": "icons",
-      "changes": "First release.",
-      "author": "L4ki",
-      "file": "packages/icons-glassy-vivid/icons-glassy-vivid-1.0.0.qpk",
-      "icon": "packages/icons-glassy-vivid/icon.png",
-      "sha256": "04ab3be1243fe8102cd1b5c123de0e46bfdd4254feb2fe360fb6387066e6a63d",
-      "size": 163840,
-      "installed_size": 147615,
-      "featured": false,
-      "shots": [
-        "packages/icons-glassy-vivid/shot1.jpg"
-      ]
-    },
-    {
-      "id": "icons-glassy-magna",
-      "name": "Magna Glassy",
-      "version": "1.0.0",
-      "summary": "Glossy glass folders from blue to violet.",
-      "description": "Glossy glass folders from blue to violet.\n\nChanges the folders and the File Manager. Other apps keep their icons.\n\nMade by L4ki. GPL-3.0 licence, github.com/L4ki. Converted for Quin from the pack on vsthemes.org. All rights stay with their owners.",
-      "category": "Appearance",
-      "kind": "icons",
-      "changes": "First release.",
-      "author": "L4ki",
-      "file": "packages/icons-glassy-magna/icons-glassy-magna-1.0.0.qpk",
-      "icon": "packages/icons-glassy-magna/icon.png",
-      "sha256": "d3042994e273e9bbfbaab9c103f7f51014da0b38941bd61922fcd8e8a1e8ebfc",
-      "size": 163840,
-      "installed_size": 147613,
-      "featured": false,
-      "shots": [
-        "packages/icons-glassy-magna/shot1.jpg"
-      ]
+      "compression": "zstd",
+      "added": "2026-12-23 02:35"
     },
     {
       "id": "icons-tahoe",
@@ -1330,7 +1256,8 @@
       "featured": false,
       "shots": [
         "packages/icons-tahoe/shot1.jpg"
-      ]
+      ],
+      "added": "2026-12-28 22:20"
     },
     {
       "id": "icons-tahoe-dark",
@@ -1350,7 +1277,8 @@
       "featured": false,
       "shots": [
         "packages/icons-tahoe-dark/shot1.jpg"
-      ]
+      ],
+      "added": "2026-12-28 22:20"
     },
     {
       "id": "icons-tahoe-clear",
@@ -1370,67 +1298,50 @@
       "featured": false,
       "shots": [
         "packages/icons-tahoe-clear/shot1.jpg"
-      ]
+      ],
+      "added": "2026-12-28 22:20"
     },
     {
-      "id": "cursor-bibata-classic",
-      "name": "Bibata Modern Classic",
-      "version": "2.0.7",
-      "summary": "Crisp matte black pointer with sharp white outline (GPL-3.0).",
-      "description": "The popular open-source Bibata Modern Classic cursor theme by Abdulkaiz Khatri (GPL-3.0), converted from official v2.0.7 Xcursor releases to native Quin OS multi-size .qcb.",
+      "id": "icons-glassy-vivid",
+      "name": "Vivid Glassy",
+      "version": "1.0.0",
+      "summary": "Folders made of layered, see-through glass.",
+      "description": "Folders made of layered, see-through glass.\n\nChanges the folders and the File Manager. Other apps keep their icons.\n\nMade by L4ki. GPL-3.0 licence, github.com/L4ki. Converted for Quin from the pack on vsthemes.org. All rights stay with their owners.",
       "category": "Appearance",
-      "kind": "cursor",
-      "changes": "Converted from Bibata v2.0.7 (17 cursor shapes, 32/48/64 px).",
-      "author": "Quin OS Team",
-      "file": "packages/cursor-bibata-classic/cursor-bibata-classic-2.0.7.qpk",
-      "icon": "packages/cursor-bibata-classic/icon.png",
-      "sha256": "19308c51b1cd97d5bdfb1a8f4f32b3075b232542954cee08c531675cf4907749",
-      "size": 573440,
-      "installed_size": 565761,
+      "kind": "icons",
+      "changes": "First release.",
+      "author": "L4ki",
+      "file": "packages/icons-glassy-vivid/icons-glassy-vivid-1.0.0.qpk",
+      "icon": "packages/icons-glassy-vivid/icon.png",
+      "sha256": "04ab3be1243fe8102cd1b5c123de0e46bfdd4254feb2fe360fb6387066e6a63d",
+      "size": 163840,
+      "installed_size": 147615,
       "featured": false,
       "shots": [
-        "packages/cursor-bibata-classic/shot1.jpg"
-      ]
+        "packages/icons-glassy-vivid/shot1.jpg"
+      ],
+      "added": "2026-12-28 22:17"
     },
     {
-      "id": "cursor-bibata-ice",
-      "name": "Bibata Modern Ice",
-      "version": "2.0.7",
-      "summary": "Clean frost-white pointer with subtle dark shadow (GPL-3.0).",
-      "description": "The popular open-source Bibata Modern Ice cursor theme by Abdulkaiz Khatri (GPL-3.0), converted from official v2.0.7 Xcursor releases to native Quin OS multi-size .qcb.",
+      "id": "icons-glassy-magna",
+      "name": "Magna Glassy",
+      "version": "1.0.0",
+      "summary": "Glossy glass folders from blue to violet.",
+      "description": "Glossy glass folders from blue to violet.\n\nChanges the folders and the File Manager. Other apps keep their icons.\n\nMade by L4ki. GPL-3.0 licence, github.com/L4ki. Converted for Quin from the pack on vsthemes.org. All rights stay with their owners.",
       "category": "Appearance",
-      "kind": "cursor",
-      "changes": "Converted from Bibata v2.0.7 (17 cursor shapes, 32/48/64 px).",
-      "author": "Quin OS Team",
-      "file": "packages/cursor-bibata-ice/cursor-bibata-ice-2.0.7.qpk",
-      "icon": "packages/cursor-bibata-ice/icon.png",
-      "sha256": "c15a6666d155ffbb42881af3f6a7bec17340bbd27547120330f9349c40fa95a9",
-      "size": 542720,
-      "installed_size": 528984,
+      "kind": "icons",
+      "changes": "First release.",
+      "author": "L4ki",
+      "file": "packages/icons-glassy-magna/icons-glassy-magna-1.0.0.qpk",
+      "icon": "packages/icons-glassy-magna/icon.png",
+      "sha256": "d3042994e273e9bbfbaab9c103f7f51014da0b38941bd61922fcd8e8a1e8ebfc",
+      "size": 163840,
+      "installed_size": 147613,
       "featured": false,
       "shots": [
-        "packages/cursor-bibata-ice/shot1.jpg"
-      ]
-    },
-    {
-      "id": "cursor-bibata-amber",
-      "name": "Bibata Modern Amber",
-      "version": "2.0.7",
-      "summary": "High-visibility warm amber pointer with crisp edges (GPL-3.0).",
-      "description": "The popular open-source Bibata Modern Amber cursor theme by Abdulkaiz Khatri (GPL-3.0), converted from official v2.0.7 Xcursor releases to native Quin OS multi-size .qcb.",
-      "category": "Appearance",
-      "kind": "cursor",
-      "changes": "Converted from Bibata v2.0.7 (17 cursor shapes, 32/48/64 px).",
-      "author": "Quin OS Team",
-      "file": "packages/cursor-bibata-amber/cursor-bibata-amber-2.0.7.qpk",
-      "icon": "packages/cursor-bibata-amber/icon.png",
-      "sha256": "be041f0cf8cc3a59edb321c64c24f29e5162522908c4f11294f5a031f8010f82",
-      "size": 624640,
-      "installed_size": 613867,
-      "featured": false,
-      "shots": [
-        "packages/cursor-bibata-amber/shot1.jpg"
-      ]
+        "packages/icons-glassy-magna/shot1.jpg"
+      ],
+      "added": "2026-12-28 22:17"
     },
     {
       "id": "cursor-castorice",
@@ -1450,7 +1361,8 @@
       "featured": false,
       "shots": [
         "packages/cursor-castorice/shot1.jpg"
-      ]
+      ],
+      "added": "2026-12-28 22:17"
     },
     {
       "id": "cursor-decody",
@@ -1470,7 +1382,8 @@
       "featured": false,
       "shots": [
         "packages/cursor-decody/shot1.jpg"
-      ]
+      ],
+      "added": "2026-12-28 22:17"
     },
     {
       "id": "cursor-dim-violet",
@@ -1490,7 +1403,8 @@
       "featured": false,
       "shots": [
         "packages/cursor-dim-violet/shot1.jpg"
-      ]
+      ],
+      "added": "2026-12-28 22:17"
     },
     {
       "id": "cursor-fluent-dark",
@@ -1510,7 +1424,8 @@
       "featured": false,
       "shots": [
         "packages/cursor-fluent-dark/shot1.jpg"
-      ]
+      ],
+      "added": "2026-12-28 22:17"
     },
     {
       "id": "cursor-fluent-light",
@@ -1530,7 +1445,8 @@
       "featured": false,
       "shots": [
         "packages/cursor-fluent-light/shot1.jpg"
-      ]
+      ],
+      "added": "2026-12-28 22:17"
     },
     {
       "id": "cursor-fluent-dark-tl",
@@ -1550,7 +1466,8 @@
       "featured": false,
       "shots": [
         "packages/cursor-fluent-dark-tl/shot1.jpg"
-      ]
+      ],
+      "added": "2026-12-28 22:17"
     },
     {
       "id": "cursor-fluent-light-tl",
@@ -1570,7 +1487,8 @@
       "featured": false,
       "shots": [
         "packages/cursor-fluent-light-tl/shot1.jpg"
-      ]
+      ],
+      "added": "2026-12-28 22:17"
     },
     {
       "id": "cursor-ftbiy",
@@ -1590,7 +1508,8 @@
       "featured": false,
       "shots": [
         "packages/cursor-ftbiy/shot1.jpg"
-      ]
+      ],
+      "added": "2026-12-28 22:17"
     },
     {
       "id": "cursor-fu-hua-taixu",
@@ -1610,7 +1529,8 @@
       "featured": false,
       "shots": [
         "packages/cursor-fu-hua-taixu/shot1.jpg"
-      ]
+      ],
+      "added": "2026-12-28 22:17"
     },
     {
       "id": "cursor-fu-hua-bengluo",
@@ -1630,7 +1550,8 @@
       "featured": false,
       "shots": [
         "packages/cursor-fu-hua-bengluo/shot1.jpg"
-      ]
+      ],
+      "added": "2026-12-28 22:17"
     },
     {
       "id": "cursor-heart-pendant",
@@ -1650,7 +1571,8 @@
       "featured": false,
       "shots": [
         "packages/cursor-heart-pendant/shot1.jpg"
-      ]
+      ],
+      "added": "2026-12-28 22:17"
     },
     {
       "id": "cursor-macos",
@@ -1670,7 +1592,8 @@
       "featured": false,
       "shots": [
         "packages/cursor-macos/shot1.jpg"
-      ]
+      ],
+      "added": "2026-12-28 22:17"
     },
     {
       "id": "cursor-miku",
@@ -1690,7 +1613,8 @@
       "featured": false,
       "shots": [
         "packages/cursor-miku/shot1.jpg"
-      ]
+      ],
+      "added": "2026-12-28 22:17"
     },
     {
       "id": "cursor-pando-light",
@@ -1710,7 +1634,8 @@
       "featured": false,
       "shots": [
         "packages/cursor-pando-light/shot1.jpg"
-      ]
+      ],
+      "added": "2026-12-28 22:17"
     },
     {
       "id": "cursor-pando-light-sh",
@@ -1730,7 +1655,8 @@
       "featured": false,
       "shots": [
         "packages/cursor-pando-light-sh/shot1.jpg"
-      ]
+      ],
+      "added": "2026-12-28 22:17"
     },
     {
       "id": "cursor-pando-dark",
@@ -1750,7 +1676,8 @@
       "featured": false,
       "shots": [
         "packages/cursor-pando-dark/shot1.jpg"
-      ]
+      ],
+      "added": "2026-12-28 22:17"
     },
     {
       "id": "cursor-pando-dark-sh",
@@ -1770,7 +1697,8 @@
       "featured": false,
       "shots": [
         "packages/cursor-pando-dark-sh/shot1.jpg"
-      ]
+      ],
+      "added": "2026-12-28 22:17"
     },
     {
       "id": "cursor-rainbow-unicorn",
@@ -1790,7 +1718,8 @@
       "featured": false,
       "shots": [
         "packages/cursor-rainbow-unicorn/shot1.jpg"
-      ]
+      ],
+      "added": "2026-12-28 22:17"
     },
     {
       "id": "cursor-saber-alter",
@@ -1810,7 +1739,8 @@
       "featured": false,
       "shots": [
         "packages/cursor-saber-alter/shot1.jpg"
-      ]
+      ],
+      "added": "2026-12-28 22:17"
     },
     {
       "id": "cursor-gojo",
@@ -1830,7 +1760,8 @@
       "featured": false,
       "shots": [
         "packages/cursor-gojo/shot1.jpg"
-      ]
+      ],
+      "added": "2026-12-28 22:17"
     },
     {
       "id": "cursor-gojo-shades",
@@ -1850,7 +1781,8 @@
       "featured": false,
       "shots": [
         "packages/cursor-gojo-shades/shot1.jpg"
-      ]
+      ],
+      "added": "2026-12-28 22:17"
     },
     {
       "id": "cursor-gojo-blindfold",
@@ -1870,7 +1802,8 @@
       "featured": false,
       "shots": [
         "packages/cursor-gojo-blindfold/shot1.jpg"
-      ]
+      ],
+      "added": "2026-12-28 22:17"
     },
     {
       "id": "cursor-vision-black",
@@ -1890,7 +1823,8 @@
       "featured": false,
       "shots": [
         "packages/cursor-vision-black/shot1.jpg"
-      ]
+      ],
+      "added": "2026-12-28 22:17"
     },
     {
       "id": "cursor-vision-white",
@@ -1910,7 +1844,8 @@
       "featured": false,
       "shots": [
         "packages/cursor-vision-white/shot1.jpg"
-      ]
+      ],
+      "added": "2026-12-28 22:17"
     },
     {
       "id": "cursor-vs-21",
@@ -1930,67 +1865,8 @@
       "featured": false,
       "shots": [
         "packages/cursor-vs-21/shot1.jpg"
-      ]
-    },
-    {
-      "id": "theme-aurora",
-      "name": "Aurora",
-      "version": "1.4.0",
-      "summary": "Full Quinland shell with bar, overview, sidebar, and widgets.",
-      "description": "Full Quinland shell with bar, overview, sidebar, and widgets.\n\nQuinland shell theme installed to ~/.config/quinland/themes/theme-aurora/. Apply it directly from Package Manager or `theme use theme-aurora`.",
-      "category": "Appearance",
-      "kind": "shell",
-      "changes": "First release in the Package Manager Appearance Hub.",
-      "author": "Quin OS Team",
-      "file": "packages/theme-aurora/theme-aurora-1.4.0.qpk",
-      "icon": "packages/theme-aurora/icon.png",
-      "sha256": "42bb275f5c766c768d0d725b06c75148deab554207c252e52ed0db8a1880b826",
-      "size": 583680,
-      "installed_size": 566442,
-      "featured": true,
-      "shots": [
-        "packages/theme-aurora/shot1.jpg"
-      ]
-    },
-    {
-      "id": "theme-sakura",
-      "name": "Sakura",
-      "version": "1.0.0",
-      "summary": "Rounded frame shell with edge popout panels and launcher.",
-      "description": "Rounded frame shell with edge popout panels and launcher.\n\nQuinland shell theme installed to ~/.config/quinland/themes/theme-sakura/. Apply it directly from Package Manager or `theme use theme-sakura`.",
-      "category": "Appearance",
-      "kind": "shell",
-      "changes": "First release in the Package Manager Appearance Hub.",
-      "author": "Quin OS Team",
-      "file": "packages/theme-sakura/theme-sakura-1.0.0.qpk",
-      "icon": "packages/theme-sakura/icon.png",
-      "sha256": "80abc8a5746514511e016f9d49c8b23b0aeb74e1656b5a5d1ddc984c48616644",
-      "size": 542720,
-      "installed_size": 524219,
-      "featured": true,
-      "shots": [
-        "packages/theme-sakura/shot1.jpg"
-      ]
-    },
-    {
-      "id": "theme-xianshu",
-      "name": "XianShu",
-      "version": "1.0.0",
-      "summary": "Preset-driven Quinland shell with switchable desktop looks.",
-      "description": "Preset-driven Quinland shell with switchable desktop looks.\n\nQuinland shell theme installed to ~/.config/quinland/themes/theme-xianshu/. Apply it directly from Package Manager or `theme use theme-xianshu`.",
-      "category": "Appearance",
-      "kind": "shell",
-      "changes": "First release in the Package Manager Appearance Hub.",
-      "author": "Quin OS Team",
-      "file": "packages/theme-xianshu/theme-xianshu-1.0.0.qpk",
-      "icon": "packages/theme-xianshu/icon.png",
-      "sha256": "682e6567ec0cf3da46636a7284a94e0b1fb01a6629f96d223578e37883770ccb",
-      "size": 727040,
-      "installed_size": 706533,
-      "featured": false,
-      "shots": [
-        "packages/theme-xianshu/shot1.jpg"
-      ]
+      ],
+      "added": "2026-12-28 22:17"
     },
     {
       "id": "theme-kiloson",
@@ -2013,7 +1889,239 @@
         "packages/theme-kiloson/shot2.jpg",
         "packages/theme-kiloson/shot3.jpg",
         "packages/theme-kiloson/shot4.jpg"
-      ]
+      ],
+      "added": "2026-12-28 22:17"
+    },
+    {
+      "id": "icons-nordic",
+      "name": "Nordic Frost Icons",
+      "version": "1.0.0",
+      "summary": "Cool Arctic slate squircles with crisp Tabler vector glyphs (MIT).",
+      "description": "A calm Nordic-inspired icon pack built from Tabler Icons (MIT license) rendered onto frosted slate-blue squircle badges. Overrides 38+ desktop, folder, and app icons.",
+      "category": "Appearance",
+      "kind": "icons",
+      "changes": "First release (39 icons based on Tabler Icons, MIT).",
+      "author": "Quin OS Team",
+      "file": "packages/icons-nordic/icons-nordic-1.0.0.qpk",
+      "icon": "packages/icons-nordic/icon.png",
+      "sha256": "3aaf45172eef906ef1f3b8f1c89f616de4b2a971458d5738952ac3719275dd7b",
+      "size": 665600,
+      "installed_size": 639158,
+      "featured": false,
+      "shots": [
+        "packages/icons-nordic/shot1.jpg"
+      ],
+      "added": "2026-12-27 10:31"
+    },
+    {
+      "id": "icons-catppuccin",
+      "name": "Catppuccin Mocha Icons",
+      "version": "1.0.0",
+      "summary": "Soft pastel glyphs on warm Mocha dark tiles (MIT Tabler Icons).",
+      "description": "Cozy Catppuccin Mocha palette paired with crisp Tabler vector glyphs (MIT license). Designed to harmonize with dark wallpapers and the Catppuccin theme.",
+      "category": "Appearance",
+      "kind": "icons",
+      "changes": "First release (39 icons based on Tabler Icons, MIT).",
+      "author": "Quin OS Team",
+      "file": "packages/icons-catppuccin/icons-catppuccin-1.0.0.qpk",
+      "icon": "packages/icons-catppuccin/icon.png",
+      "sha256": "b008a2e4d41bb374aba8a7baf2ab4260fd7a983df9c922fbcd2aa81f45f97e8e",
+      "size": 665600,
+      "installed_size": 639163,
+      "featured": false,
+      "shots": [
+        "packages/icons-catppuccin/shot1.jpg"
+      ],
+      "added": "2026-12-27 10:31"
+    },
+    {
+      "id": "icons-tokyo-night",
+      "name": "Tokyo Night Icons",
+      "version": "1.0.0",
+      "summary": "Deep midnight tiles with electric blue, cyan and rose glyphs (MIT).",
+      "description": "Inspired by Tokyo Night neon palettes using Tabler Icons (MIT license). Sharp strokes and vivid accents stand out cleanly against dark moody wallpapers.",
+      "category": "Appearance",
+      "kind": "icons",
+      "changes": "First release (39 icons based on Tabler Icons, MIT).",
+      "author": "Quin OS Team",
+      "file": "packages/icons-tokyo-night/icons-tokyo-night-1.0.0.qpk",
+      "icon": "packages/icons-tokyo-night/icon.png",
+      "sha256": "e3963f8b2a8301931a5444f9c4372f9920639b945f4f2c0dd0600e1fbb0bd2fd",
+      "size": 665600,
+      "installed_size": 639163,
+      "featured": false,
+      "shots": [
+        "packages/icons-tokyo-night/shot1.jpg"
+      ],
+      "added": "2026-12-27 10:31"
+    },
+    {
+      "id": "icons-minimal-mono",
+      "name": "Minimal Mono Icons",
+      "version": "1.0.0",
+      "summary": "Ultra-clean monochrome white glyphs on matte obsidian tiles (MIT).",
+      "description": "Distraction-free monochrome icon pack built from Tabler Icons (MIT license). High-contrast matte obsidian squircles keep your desktop calm and focused.",
+      "category": "Appearance",
+      "kind": "icons",
+      "changes": "First release (39 icons based on Tabler Icons, MIT).",
+      "author": "Quin OS Team",
+      "file": "packages/icons-minimal-mono/icons-minimal-mono-1.0.0.qpk",
+      "icon": "packages/icons-minimal-mono/icon.png",
+      "sha256": "a0f134752cffe310eceaf536edfb4c2b8232f784742db7bb54ddeee52a36a9bc",
+      "size": 665600,
+      "installed_size": 639164,
+      "featured": false,
+      "shots": [
+        "packages/icons-minimal-mono/shot1.jpg"
+      ],
+      "added": "2026-12-27 10:31"
+    },
+    {
+      "id": "icons-sunset",
+      "name": "Sunset Glass Icons",
+      "version": "1.0.0",
+      "summary": "Warm coral, amber, and violet gradients with crisp white glyphs (MIT).",
+      "description": "Vibrant gradient icon badges built from Tabler Icons (MIT license). Great match for bright, anime, and colorful widescreen wallpapers.",
+      "category": "Appearance",
+      "kind": "icons",
+      "changes": "First release (39 icons based on Tabler Icons, MIT).",
+      "author": "Quin OS Team",
+      "file": "packages/icons-sunset/icons-sunset-1.0.0.qpk",
+      "icon": "packages/icons-sunset/icon.png",
+      "sha256": "2749cda14e9f0b8ec187ebcf811935dbd37115cc79670a60624465d0513954f7",
+      "size": 665600,
+      "installed_size": 639162,
+      "featured": false,
+      "shots": [
+        "packages/icons-sunset/shot1.jpg"
+      ],
+      "added": "2026-12-27 10:31"
+    },
+    {
+      "id": "cursor-bibata-classic",
+      "name": "Bibata Modern Classic",
+      "version": "2.0.7",
+      "summary": "Crisp matte black pointer with sharp white outline (GPL-3.0).",
+      "description": "The popular open-source Bibata Modern Classic cursor theme by Abdulkaiz Khatri (GPL-3.0), converted from official v2.0.7 Xcursor releases to native Quin OS multi-size .qcb.",
+      "category": "Appearance",
+      "kind": "cursor",
+      "changes": "Converted from Bibata v2.0.7 (17 cursor shapes, 32/48/64 px).",
+      "author": "Quin OS Team",
+      "file": "packages/cursor-bibata-classic/cursor-bibata-classic-2.0.7.qpk",
+      "icon": "packages/cursor-bibata-classic/icon.png",
+      "sha256": "19308c51b1cd97d5bdfb1a8f4f32b3075b232542954cee08c531675cf4907749",
+      "size": 573440,
+      "installed_size": 565761,
+      "featured": false,
+      "shots": [
+        "packages/cursor-bibata-classic/shot1.jpg"
+      ],
+      "added": "2026-12-27 10:31"
+    },
+    {
+      "id": "cursor-bibata-ice",
+      "name": "Bibata Modern Ice",
+      "version": "2.0.7",
+      "summary": "Clean frost-white pointer with subtle dark shadow (GPL-3.0).",
+      "description": "The popular open-source Bibata Modern Ice cursor theme by Abdulkaiz Khatri (GPL-3.0), converted from official v2.0.7 Xcursor releases to native Quin OS multi-size .qcb.",
+      "category": "Appearance",
+      "kind": "cursor",
+      "changes": "Converted from Bibata v2.0.7 (17 cursor shapes, 32/48/64 px).",
+      "author": "Quin OS Team",
+      "file": "packages/cursor-bibata-ice/cursor-bibata-ice-2.0.7.qpk",
+      "icon": "packages/cursor-bibata-ice/icon.png",
+      "sha256": "c15a6666d155ffbb42881af3f6a7bec17340bbd27547120330f9349c40fa95a9",
+      "size": 542720,
+      "installed_size": 528984,
+      "featured": false,
+      "shots": [
+        "packages/cursor-bibata-ice/shot1.jpg"
+      ],
+      "added": "2026-12-27 10:31"
+    },
+    {
+      "id": "cursor-bibata-amber",
+      "name": "Bibata Modern Amber",
+      "version": "2.0.7",
+      "summary": "High-visibility warm amber pointer with crisp edges (GPL-3.0).",
+      "description": "The popular open-source Bibata Modern Amber cursor theme by Abdulkaiz Khatri (GPL-3.0), converted from official v2.0.7 Xcursor releases to native Quin OS multi-size .qcb.",
+      "category": "Appearance",
+      "kind": "cursor",
+      "changes": "Converted from Bibata v2.0.7 (17 cursor shapes, 32/48/64 px).",
+      "author": "Quin OS Team",
+      "file": "packages/cursor-bibata-amber/cursor-bibata-amber-2.0.7.qpk",
+      "icon": "packages/cursor-bibata-amber/icon.png",
+      "sha256": "be041f0cf8cc3a59edb321c64c24f29e5162522908c4f11294f5a031f8010f82",
+      "size": 624640,
+      "installed_size": 613867,
+      "featured": false,
+      "shots": [
+        "packages/cursor-bibata-amber/shot1.jpg"
+      ],
+      "added": "2026-12-27 10:31"
+    },
+    {
+      "id": "theme-xianshu",
+      "name": "XianShu",
+      "version": "1.0.0",
+      "summary": "Preset-driven Quinland shell with switchable desktop looks.",
+      "description": "Preset-driven Quinland shell with switchable desktop looks.\n\nQuinland shell theme installed to ~/.config/quinland/themes/theme-xianshu/. Apply it directly from Package Manager or `theme use theme-xianshu`.",
+      "category": "Appearance",
+      "kind": "shell",
+      "changes": "First release in the Package Manager Appearance Hub.",
+      "author": "Quin OS Team",
+      "file": "packages/theme-xianshu/theme-xianshu-1.0.0.qpk",
+      "icon": "packages/theme-xianshu/icon.png",
+      "sha256": "682e6567ec0cf3da46636a7284a94e0b1fb01a6629f96d223578e37883770ccb",
+      "size": 727040,
+      "installed_size": 706533,
+      "featured": false,
+      "shots": [
+        "packages/theme-xianshu/shot1.jpg"
+      ],
+      "added": "2026-12-27 08:40"
+    },
+    {
+      "id": "theme-sakura",
+      "name": "Sakura",
+      "version": "1.0.0",
+      "summary": "Rounded frame shell with edge popout panels and launcher.",
+      "description": "Rounded frame shell with edge popout panels and launcher.\n\nQuinland shell theme installed to ~/.config/quinland/themes/theme-sakura/. Apply it directly from Package Manager or `theme use theme-sakura`.",
+      "category": "Appearance",
+      "kind": "shell",
+      "changes": "First release in the Package Manager Appearance Hub.",
+      "author": "Quin OS Team",
+      "file": "packages/theme-sakura/theme-sakura-1.0.0.qpk",
+      "icon": "packages/theme-sakura/icon.png",
+      "sha256": "80abc8a5746514511e016f9d49c8b23b0aeb74e1656b5a5d1ddc984c48616644",
+      "size": 542720,
+      "installed_size": 524219,
+      "featured": true,
+      "shots": [
+        "packages/theme-sakura/shot1.jpg"
+      ],
+      "added": "2026-12-27 07:50"
+    },
+    {
+      "id": "theme-aurora",
+      "name": "Aurora",
+      "version": "1.4.0",
+      "summary": "Full Quinland shell with bar, overview, sidebar, and widgets.",
+      "description": "Full Quinland shell with bar, overview, sidebar, and widgets.\n\nQuinland shell theme installed to ~/.config/quinland/themes/theme-aurora/. Apply it directly from Package Manager or `theme use theme-aurora`.",
+      "category": "Appearance",
+      "kind": "shell",
+      "changes": "First release in the Package Manager Appearance Hub.",
+      "author": "Quin OS Team",
+      "file": "packages/theme-aurora/theme-aurora-1.4.0.qpk",
+      "icon": "packages/theme-aurora/icon.png",
+      "sha256": "42bb275f5c766c768d0d725b06c75148deab554207c252e52ed0db8a1880b826",
+      "size": 583680,
+      "installed_size": 566442,
+      "featured": true,
+      "shots": [
+        "packages/theme-aurora/shot1.jpg"
+      ],
+      "added": "2026-12-24 04:55"
     }
   ]
 }

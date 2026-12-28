@@ -75,19 +75,11 @@ pkg install blockball
 | **Quin VPN** (`vpn`) | 1.0.0 | app | Your WireGuard connections on a map, one click to connect. |
 | **WebAssembly Runner** (`wasm`) | 1.0.2 | app | Open a .wasm module, see its imports and exports, run it or call its functions. |
 | **Windows Apps** (`wine`) | 1.2.0 | app | Open Windows programs (.exe) in windows of their own. |
-| **Nordic Frost Icons** (`icons-nordic`) | 1.0.0 | Icon pack | Cool Arctic slate squircles with crisp Tabler vector glyphs (MIT). |
-| **Catppuccin Mocha Icons** (`icons-catppuccin`) | 1.0.0 | Icon pack | Soft pastel glyphs on warm Mocha dark tiles (MIT Tabler Icons). |
-| **Tokyo Night Icons** (`icons-tokyo-night`) | 1.0.0 | Icon pack | Deep midnight tiles with electric blue, cyan and rose glyphs (MIT). |
-| **Minimal Mono Icons** (`icons-minimal-mono`) | 1.0.0 | Icon pack | Ultra-clean monochrome white glyphs on matte obsidian tiles (MIT). |
-| **Sunset Glass Icons** (`icons-sunset`) | 1.0.0 | Icon pack | Warm coral, amber, and violet gradients with crisp white glyphs (MIT). |
-| **Vivid Glassy** (`icons-glassy-vivid`) | 1.0.0 | Icon pack | Folders made of layered, see-through glass. |
-| **Magna Glassy** (`icons-glassy-magna`) | 1.0.0 | Icon pack | Glossy glass folders from blue to violet. |
 | **Tahoe Light** (`icons-tahoe`) | 1.0.0 | Icon pack | Colourful glass icons in the style of a new Mac. |
 | **Tahoe Dark** (`icons-tahoe-dark`) | 1.0.0 | Icon pack | The Tahoe icons on black glass. |
 | **Tahoe Clear** (`icons-tahoe-clear`) | 1.0.0 | Icon pack | The Tahoe icons in clear grey glass. |
-| **Bibata Modern Classic** (`cursor-bibata-classic`) | 2.0.7 | Cursor theme | Crisp matte black pointer with sharp white outline (GPL-3.0). |
-| **Bibata Modern Ice** (`cursor-bibata-ice`) | 2.0.7 | Cursor theme | Clean frost-white pointer with subtle dark shadow (GPL-3.0). |
-| **Bibata Modern Amber** (`cursor-bibata-amber`) | 2.0.7 | Cursor theme | High-visibility warm amber pointer with crisp edges (GPL-3.0). |
+| **Vivid Glassy** (`icons-glassy-vivid`) | 1.0.0 | Icon pack | Folders made of layered, see-through glass. |
+| **Magna Glassy** (`icons-glassy-magna`) | 1.0.0 | Icon pack | Glossy glass folders from blue to violet. |
 | **Castorice** (`cursor-castorice`) | 1.0.0 | Cursor theme | Animated Castorice pointers in soft violet. |
 | **DeCody** (`cursor-decody`) | 1.0.0 | Cursor theme | A clean pointer set with a style of its own. |
 | **DIM Violet** (`cursor-dim-violet`) | 1.0.0 | Cursor theme | Dark pointers with a violet edge, every one of them animated. |
@@ -113,9 +105,17 @@ pkg install blockball
 | **Vision Black** (`cursor-vision-black`) | 1.0.0 | Cursor theme | Simple black pointers. |
 | **Vision White** (`cursor-vision-white`) | 1.0.0 | Cursor theme | Simple white pointers. |
 | **VS 21** (`cursor-vs-21`) | 1.0.0 | Cursor theme | The VS 21 pointer set. |
-| **Aurora** (`theme-aurora`) | 1.4.0 | Quinland theme | Full Quinland shell with bar, overview, sidebar, and widgets. |
-| **Sakura** (`theme-sakura`) | 1.0.0 | Quinland theme | Rounded frame shell with edge popout panels and launcher. |
-| **XianShu** (`theme-xianshu`) | 1.0.0 | Quinland theme | Preset-driven Quinland shell with switchable desktop looks. |
 | **Kiloson** (`theme-kiloson`) | 1.0.0 | Quinland theme | A thin frame, a slim bar and a board of widgets you arrange yourself. |
+| **Nordic Frost Icons** (`icons-nordic`) | 1.0.0 | Icon pack | Cool Arctic slate squircles with crisp Tabler vector glyphs (MIT). |
+| **Catppuccin Mocha Icons** (`icons-catppuccin`) | 1.0.0 | Icon pack | Soft pastel glyphs on warm Mocha dark tiles (MIT Tabler Icons). |
+| **Tokyo Night Icons** (`icons-tokyo-night`) | 1.0.0 | Icon pack | Deep midnight tiles with electric blue, cyan and rose glyphs (MIT). |
+| **Minimal Mono Icons** (`icons-minimal-mono`) | 1.0.0 | Icon pack | Ultra-clean monochrome white glyphs on matte obsidian tiles (MIT). |
+| **Sunset Glass Icons** (`icons-sunset`) | 1.0.0 | Icon pack | Warm coral, amber, and violet gradients with crisp white glyphs (MIT). |
+| **Bibata Modern Classic** (`cursor-bibata-classic`) | 2.0.7 | Cursor theme | Crisp matte black pointer with sharp white outline (GPL-3.0). |
+| **Bibata Modern Ice** (`cursor-bibata-ice`) | 2.0.7 | Cursor theme | Clean frost-white pointer with subtle dark shadow (GPL-3.0). |
+| **Bibata Modern Amber** (`cursor-bibata-amber`) | 2.0.7 | Cursor theme | High-visibility warm amber pointer with crisp edges (GPL-3.0). |
+| **XianShu** (`theme-xianshu`) | 1.0.0 | Quinland theme | Preset-driven Quinland shell with switchable desktop looks. |
+| **Sakura** (`theme-sakura`) | 1.0.0 | Quinland theme | Rounded frame shell with edge popout panels and launcher. |
+| **Aurora** (`theme-aurora`) | 1.4.0 | Quinland theme | Full Quinland shell with bar, overview, sidebar, and widgets. |
 
 Packages are built by `packages/build.py` in the Quin OS source tree. Each `.qpk` is a tar archive with a `package.json`; `index.json` lists every package with its SHA-256, which Quin OS checks before installing, and `index.json.sig` is its signature: Quin OS uses the list only if that signature is good.
