@@ -80,14 +80,42 @@ pkg install blockball
 | **Tokyo Night Icons** (`icons-tokyo-night`) | 1.0.0 | Icon pack | Deep midnight tiles with electric blue, cyan and rose glyphs (MIT). |
 | **Minimal Mono Icons** (`icons-minimal-mono`) | 1.0.0 | Icon pack | Ultra-clean monochrome white glyphs on matte obsidian tiles (MIT). |
 | **Sunset Glass Icons** (`icons-sunset`) | 1.0.0 | Icon pack | Warm coral, amber, and violet gradients with crisp white glyphs (MIT). |
+| **Vivid Glassy** (`icons-glassy-vivid`) | 1.0.0 | Icon pack | Folders made of layered, see-through glass. |
+| **Magna Glassy** (`icons-glassy-magna`) | 1.0.0 | Icon pack | Glossy glass folders from blue to violet. |
+| **Tahoe Light** (`icons-tahoe`) | 1.0.0 | Icon pack | Colourful glass icons in the style of a new Mac. |
+| **Tahoe Dark** (`icons-tahoe-dark`) | 1.0.0 | Icon pack | The Tahoe icons on black glass. |
+| **Tahoe Clear** (`icons-tahoe-clear`) | 1.0.0 | Icon pack | The Tahoe icons in clear grey glass. |
 | **Bibata Modern Classic** (`cursor-bibata-classic`) | 2.0.7 | Cursor theme | Crisp matte black pointer with sharp white outline (GPL-3.0). |
 | **Bibata Modern Ice** (`cursor-bibata-ice`) | 2.0.7 | Cursor theme | Clean frost-white pointer with subtle dark shadow (GPL-3.0). |
 | **Bibata Modern Amber** (`cursor-bibata-amber`) | 2.0.7 | Cursor theme | High-visibility warm amber pointer with crisp edges (GPL-3.0). |
-| **Tokyo Night** (`theme-tokyo-night`) | 1.0.0 | Quinland theme | Cool blue borders on a deep night background. |
-| **Catppuccin Mocha** (`theme-catppuccin-mocha`) | 1.0.0 | Quinland theme | Soft lavender borders and rounder corners. |
-| **Minimal** (`theme-minimal`) | 1.0.0 | Quinland theme | No gaps, no corners, one thin clean border. |
+| **Castorice** (`cursor-castorice`) | 1.0.0 | Cursor theme | Animated Castorice pointers in soft violet. |
+| **DeCody** (`cursor-decody`) | 1.0.0 | Cursor theme | A clean pointer set with a style of its own. |
+| **DIM Violet** (`cursor-dim-violet`) | 1.0.0 | Cursor theme | Dark pointers with a violet edge, every one of them animated. |
+| **Fluent Dark** (`cursor-fluent-dark`) | 1.0.0 | Cursor theme | Windows 11 Fluent pointers in dark. |
+| **Fluent Light** (`cursor-fluent-light`) | 1.0.0 | Cursor theme | Windows 11 Fluent pointers in light. |
+| **Fluent Dark Tailless** (`cursor-fluent-dark-tl`) | 1.0.0 | Cursor theme | Dark Fluent pointers without the tail. |
+| **Fluent Light Tailless** (`cursor-fluent-light-tl`) | 1.0.0 | Cursor theme | Light Fluent pointers without the tail. |
+| **FTBIY** (`cursor-ftbiy`) | 1.0.0 | Cursor theme | The FTBIY pointer set. |
+| **Fu Hua Taixu** (`cursor-fu-hua-taixu`) | 1.0.0 | Cursor theme | Honkai Impact pointers: Fu Hua, Taixu. |
+| **Fu Hua Bengluo** (`cursor-fu-hua-bengluo`) | 1.0.0 | Cursor theme | Honkai Impact pointers: Fu Hua, Bengluo. |
+| **Heart Pendant** (`cursor-heart-pendant`) | 1.0.0 | Cursor theme | Animated pointers with a heart pendant. |
+| **macOS Style** (`cursor-macos`) | 1.0.0 | Cursor theme | Black pointers in the style of a Mac. |
+| **Miku Hatsune** (`cursor-miku`) | 1.0.0 | Cursor theme | Animated Hatsune Miku pointers. |
+| **PandO Light** (`cursor-pando-light`) | 1.0.0 | Cursor theme | Rounded pointers in orange and violet with a white edge. |
+| **PandO Light Shadow** (`cursor-pando-light-sh`) | 1.0.0 | Cursor theme | Rounded pointers in orange and violet with a white edge and a shadow. |
+| **PandO Dark** (`cursor-pando-dark`) | 1.0.0 | Cursor theme | Rounded black pointers with a glowing edge. |
+| **PandO Dark Shadow** (`cursor-pando-dark-sh`) | 1.0.0 | Cursor theme | Rounded black pointers with a glowing edge and a shadow. |
+| **Rainbow Unicorn** (`cursor-rainbow-unicorn`) | 1.0.0 | Cursor theme | Animated unicorn pointers in rainbow colours. |
+| **Saber Alter** (`cursor-saber-alter`) | 1.0.0 | Cursor theme | Animated Saber Alter pointers. |
+| **Satoru Gojo** (`cursor-gojo`) | 1.0.0 | Cursor theme | Animated Satoru Gojo pointers. |
+| **Gojo Shades** (`cursor-gojo-shades`) | 1.0.0 | Cursor theme | Animated Gojo pointers, with his sunglasses. |
+| **Gojo Blindfold** (`cursor-gojo-blindfold`) | 1.0.0 | Cursor theme | Animated Gojo pointers, with his blindfold. |
+| **Vision Black** (`cursor-vision-black`) | 1.0.0 | Cursor theme | Simple black pointers. |
+| **Vision White** (`cursor-vision-white`) | 1.0.0 | Cursor theme | Simple white pointers. |
+| **VS 21** (`cursor-vs-21`) | 1.0.0 | Cursor theme | The VS 21 pointer set. |
 | **Aurora** (`theme-aurora`) | 1.4.0 | Quinland theme | Full Quinland shell with bar, overview, sidebar, and widgets. |
 | **Sakura** (`theme-sakura`) | 1.0.0 | Quinland theme | Rounded frame shell with edge popout panels and launcher. |
 | **XianShu** (`theme-xianshu`) | 1.0.0 | Quinland theme | Preset-driven Quinland shell with switchable desktop looks. |
+| **Kiloson** (`theme-kiloson`) | 1.0.0 | Quinland theme | A thin frame, a slim bar and a board of widgets you arrange yourself. |
 
 Packages are built by `packages/build.py` in the Quin OS source tree. Each `.qpk` is a tar archive with a `package.json`; `index.json` lists every package with its SHA-256, which Quin OS checks before installing, and `index.json.sig` is its signature: Quin OS uses the list only if that signature is good.
