@@ -1,6 +1,6 @@
 {
   "name": "Quin OS Packages",
-  "updated": "2026-12-28",
+  "updated": "2027-01-02",
   "format": 1,
   "packages": [
     {
@@ -1084,18 +1084,18 @@
     {
       "id": "quin-studio",
       "name": "Quin Studio",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "summary": "Write, build and run programs on Quin OS.",
       "description": "The code editor made for Quin OS. Start from a template, write C or QID, and press Run: your program is compiled on this computer and opens in its own window. It has a debugger, a profiler, a memory checker, tests, Git, an interface designer and an HTML preview, and it makes packages of your apps.\n\nMore languages come as packages: Rust, Clang, and the Studio extensions.\n\nRemoving it leaves your projects in the Projects folder. The compiler is part of Quin OS and still works in Terminal.",
       "category": "Tools",
       "kind": "app",
-      "changes": "Quin Studio is a package now.",
+      "changes": "Short forms for .qid, known as Emmet: type row*3>icon+text{Item $} or ! and press Tab, and the code is written for you; Tab goes on to the next place to fill in. The editor and the preview know the new .qid: types, struct, enum, match, canvas, filters, keyframes, and display-layout with align-horizontal and align-vertical.",
       "author": "Quin OS Team",
-      "file": "packages/quin-studio/quin-studio-1.0.0.qpk",
+      "file": "packages/quin-studio/quin-studio-1.1.0.qpk",
       "icon": "packages/quin-studio/icon.png",
-      "sha256": "4a18567d501695cb5dedd60288bd4441892ae16a2df3a23b382452577444bab3",
-      "size": 4505600,
-      "installed_size": 4289183,
+      "sha256": "9bdc42b51f4d7d9994db3eec3eb537a47b2fe93b37f35a38e7cca1b7355d6264",
+      "size": 4587520,
+      "installed_size": 4373975,
       "featured": true,
       "shots": [
         "packages/quin-studio/shot1.png"
