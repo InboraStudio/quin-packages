@@ -44,7 +44,7 @@ pkg install blockball
 | **Web Languages for Quin Studio** (`lang-web`) | 1.0.1 | Studio extension | JavaScript, JSON and CSS colours for Quin Studio. |
 | **Shell and Config Files for Quin Studio** (`lang-config`) | 1.0.1 | Studio extension | Shell scripts (Ctrl+R runs them), Makefiles, YAML, TOML and SQL in Quin Studio. |
 | **Rust** (`rust`) | 1.99.1 | Studio extension | The Rust language: rustc and cargo in Terminal, and Rust projects in Quin Studio. |
-| **Assistant** (`assistant`) | 2.0.0 | app | Chat with Google's Gemini, using your own free key. |
+| **Assistant** (`assistant`) | 2.1.0 | app | Chat with Google's Gemini, or with a model that runs on your own computer. |
 | **Blender** (`blender`) | 3.6.23 | app | 3D modeling, animation, Eevee and CPU Cycles. Needs Windows Apps. |
 | **Browser** (`browser`) | 1.0.0 | app | Browse the web, with tabs, split view and an ad blocker. |
 | **Chess** (`chess`) | 1.0.1 | app | Play chess against the computer. |
