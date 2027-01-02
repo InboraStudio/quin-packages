@@ -1026,6 +1026,29 @@
       "added": "2026-12-24 23:30"
     },
     {
+      "id": "paint",
+      "name": "Paint",
+      "version": "2.0.0",
+      "summary": "Draw with shapes, pens and brushes on one page.",
+      "description": "Shapes, lines and text stay things you can pick up again: move, resize and turn them, change their colour or edit their points. Brushes paint on layers beside them: soft, pixel, chalk and spray, with an eraser and a paint bucket.\n\nDraw a rough circle, box, triangle or line with the pencil and hold still at the end, and it becomes a clean one. The pen draws curves. Two or more shapes can be joined, cut out of each other or reduced to what they share. Fills can be gradients, outlines dashed or with arrow heads, and anything can have a shadow, a blur, see-through colour or a blend mode. Pictures have brightness, contrast and saturation.\n\nThe layers are on the left: drag them, rename them, group, lock or hide them. Lines show when something is level with its neighbours.\n\nSave a drawing to go on with it later, or export it as PNG, JPEG or SVG at up to three times its size. Press ? for the keys. The icons are from Lucide (ISC licence).\n\nYour computer came with an older Paint. This one takes its place, and removing it brings the old one back. On Alpha 2.21 and older both are listed.",
+      "category": "Apps",
+      "kind": "app",
+      "changes": "A new app from the ground up: shapes, pen, pencil and text that stay editable, layers and groups, gradients, shadows and blend modes, smoother brushes, its own drawing files and SVG export.",
+      "author": "Quin OS Team",
+      "file": "packages/paint/paint-2.0.0.qpk",
+      "icon": "packages/paint/icon.png",
+      "sha256": "3e75701ed42bac5b810c205b38fb9223c74ba3235d6ee0981b3e6b1a783000c2",
+      "size": 1873920,
+      "installed_size": 1856918,
+      "featured": true,
+      "shots": [
+        "packages/paint/shot1.png",
+        "packages/paint/shot2.png",
+        "packages/paint/shot3.png"
+      ],
+      "added": "2027-01-02 15:15"
+    },
+    {
       "id": "piano",
       "name": "Piano",
       "version": "1.0.2",
